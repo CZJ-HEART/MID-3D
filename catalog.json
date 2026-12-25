@@ -1,0 +1,5409 @@
+{
+  "title": "MID-3D",
+  "version": "v1.0.0",
+  "author": "MID（CZJ-HEART）",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://github.com/CZJ-HEART/MID-3D",
+  "categories": [
+    {
+      "id": "orbital",
+      "zh": "轨道港与空间站",
+      "en": "Orbital stations",
+      "cover": "U06",
+      "members": [
+        "U06",
+        "U07",
+        "U19",
+        "U20",
+        "U21",
+        "U22",
+        "U23",
+        "U24",
+        "U25"
+      ]
+    },
+    {
+      "id": "clouds",
+      "zh": "浮空城与飞行器",
+      "en": "Cloud cities and craft",
+      "cover": "U41",
+      "members": [
+        "U15",
+        "U16",
+        "U41",
+        "U42",
+        "U43",
+        "U44",
+        "U45",
+        "U46"
+      ]
+    },
+    {
+      "id": "life",
+      "zh": "异星生物与化石",
+      "en": "Creatures and fossils",
+      "cover": "U47",
+      "members": [
+        "U47",
+        "U48",
+        "U49",
+        "U52",
+        "U76",
+        "U77",
+        "U87"
+      ]
+    },
+    {
+      "id": "instruments",
+      "zh": "望远镜与采冰设备",
+      "en": "Telescopes and ice harvesting",
+      "cover": "U51",
+      "members": [
+        "U50",
+        "U51",
+        "U53",
+        "U54",
+        "U55",
+        "U56"
+      ]
+    },
+    {
+      "id": "ice",
+      "zh": "冰原与极地观测",
+      "en": "Ice fields and polar research",
+      "cover": "U04",
+      "members": [
+        "U01",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "U08",
+        "U26",
+        "U27",
+        "U28",
+        "U29",
+        "U57"
+      ]
+    },
+    {
+      "id": "rings",
+      "zh": "卫星与彗核",
+      "en": "Moons and comets",
+      "cover": "U34",
+      "members": [
+        "U34",
+        "U35",
+        "U36",
+        "U37",
+        "U38",
+        "U39",
+        "U40"
+      ]
+    },
+    {
+      "id": "coast",
+      "zh": "海岸与洞穴",
+      "en": "Coasts and caves",
+      "cover": "U67",
+      "members": [
+        "U09",
+        "U10",
+        "U11",
+        "U30",
+        "U32",
+        "U67",
+        "U68",
+        "U69",
+        "U79"
+      ]
+    },
+    {
+      "id": "flora",
+      "zh": "森林与礁群",
+      "en": "Forests and reefs",
+      "cover": "U72",
+      "members": [
+        "U31",
+        "U33",
+        "U70",
+        "U71",
+        "U72",
+        "U78",
+        "U80"
+      ]
+    },
+    {
+      "id": "port",
+      "zh": "港口与船只",
+      "en": "Harbours and boats",
+      "cover": "U74",
+      "members": [
+        "U73",
+        "U74",
+        "U75"
+      ]
+    },
+    {
+      "id": "lava",
+      "zh": "火山与地热",
+      "en": "Volcanoes and geothermal systems",
+      "cover": "U62",
+      "members": [
+        "U12",
+        "U13",
+        "U14",
+        "U58",
+        "U59",
+        "U60",
+        "U61",
+        "U62",
+        "U63",
+        "U64",
+        "U65",
+        "U66"
+      ]
+    },
+    {
+      "id": "salt",
+      "zh": "风蚀地貌与晶体",
+      "en": "Rock and crystal formations",
+      "cover": "U93",
+      "members": [
+        "U17",
+        "U18",
+        "U81",
+        "U82",
+        "U83",
+        "U84",
+        "U85",
+        "U86",
+        "U88",
+        "U93"
+      ]
+    },
+    {
+      "id": "canal",
+      "zh": "盐城与天渠",
+      "en": "Saltworks and aqueducts",
+      "cover": "U90",
+      "members": [
+        "U89",
+        "U90",
+        "U91",
+        "U92"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "U01",
+      "zh": "冰塔裂门",
+      "en": "Ice Monolith",
+      "revision": "U01-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U01-Ice-Monolith.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 131,
+      "triangles": {
+        "near": 209216,
+        "mid": 45156,
+        "far": 6746,
+        "hull": 22830
+      },
+      "blenderBounds": [
+        [
+          -1279.3216552734375,
+          -426.97467041015625,
+          -870.1237182617188
+        ],
+        [
+          -204.19509887695312,
+          442.87646484375,
+          876.0
+        ]
+      ],
+      "blenderCentre": [
+        -741.758,
+        7.951,
+        2.938
+      ],
+      "gltfCentre": [
+        -741.758,
+        2.938,
+        -7.951
+      ],
+      "sha256": {
+        "U01.blend": "826b6b710dbdee9a33e4534c325b577503c4f4ec5caa191ae79f0f56770b5ce9",
+        "U01-near.glb": "fd999b5370f02a4772cc3e159ca3bcc68149eaac3ccdf85fbe508ccd6ca0c9bc",
+        "U01-mid.glb": "e190ce13419a48b7e6974af5f15972a524f77b2dfcb64450945e8c45c2618fb6",
+        "U01-far.glb": "911111d9783a377ea8f49f880a55f2fa08a4519e930631dc63d7c919dad9e12d",
+        "U01-hull.glb": "9b30e8c5496092aec78235322bce31ff294cd1838ec1b1e55c1e2be89eb655dc"
+      },
+      "sizeBytes": 25134186,
+      "archiveSHA256": "47575d5a62367eae3e7e036d22489670b29a52736b25585593f242e2d35628fb",
+      "previews": [
+        "previews/U01/U01-1.jpg",
+        "previews/U01/U01-2.jpg",
+        "previews/U01/U01-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U02",
+      "zh": "斜刃冰崖",
+      "en": "Ice Blade",
+      "revision": "U02-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U02-Ice-Blade.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 123,
+      "triangles": {
+        "near": 190544,
+        "mid": 39908,
+        "far": 5372,
+        "hull": 18732
+      },
+      "blenderBounds": [
+        [
+          204.1109619140625,
+          -300.7087097167969,
+          -745.11767578125
+        ],
+        [
+          1535.0,
+          422.7320556640625,
+          717.0
+        ]
+      ],
+      "blenderCentre": [
+        869.555,
+        61.012,
+        -14.059
+      ],
+      "gltfCentre": [
+        869.555,
+        -14.059,
+        -61.012
+      ],
+      "sha256": {
+        "U02.blend": "9f3772aeeb901efacedda27f77a844df5537c2ef73c981ca585d8e93fddafe85",
+        "U02-near.glb": "abef80b63f5d7ae366407d40cabd552e24179bcf2cab8af7dfa460c9051f366c",
+        "U02-mid.glb": "0b65480ce92fc34c437da1288dcfc848428112e2f20794617033dafd2b202dd4",
+        "U02-far.glb": "3a177129d2cac05f343186d33ca67710c97b94d788cd82305c588944af8d3399",
+        "U02-hull.glb": "3c50bb7ece85f77b19b729fece34b7d2e47dc2b3bab0db33280613b6efe8ea94"
+      },
+      "sizeBytes": 24322179,
+      "archiveSHA256": "99aa62df857e120f884016cdb2d746bcad1fd6dec9bd5ecfe333813209687a8e",
+      "previews": [
+        "previews/U02/U02-1.jpg",
+        "previews/U02/U02-2.jpg",
+        "previews/U02/U02-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U03",
+      "zh": "白昼冰峡",
+      "en": "Ice Canyon",
+      "revision": "U03-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U03-Ice-Canyon.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 407,
+      "triangles": {
+        "near": 638580,
+        "mid": 132294,
+        "far": 24800,
+        "hull": 67500
+      },
+      "blenderBounds": [
+        [
+          -7457.513671875,
+          -12125.0625,
+          -1041.4798583984375
+        ],
+        [
+          6935.1357421875,
+          12793.15625,
+          2615.535888671875
+        ]
+      ],
+      "blenderCentre": [
+        -261.189,
+        334.047,
+        787.028
+      ],
+      "gltfCentre": [
+        -261.189,
+        787.028,
+        -334.047
+      ],
+      "sha256": {
+        "U03.blend": "8cb2f7a982d93650645508396057b5c649028e6d7e81309e6578501125664721",
+        "U03-near.glb": "1ad5e5a59f784943c1e0e9e1084c5e81ac091f6643db5b00a0cae73bbb8f9c23",
+        "U03-mid.glb": "0b4ca0e52c9030f73814888522fe84589055a0927fbac29adf1758c0c795fc9e",
+        "U03-far.glb": "e3d94620520b4afebfccd8a0fba3f0341de17dff87f891ba4aeb80082c12acc0",
+        "U03-hull.glb": "3827433c3568a2221508814f5146d040f0bdc30718628494cad65138c714e77b"
+      },
+      "sizeBytes": 42366927,
+      "archiveSHA256": "b8db0b22b7961aad403df3f379a4de7d043f1d1757a6ee0437ce31ec1fb486ab",
+      "previews": [
+        "previews/U03/U03-1.jpg",
+        "previews/U03/U03-2.jpg",
+        "previews/U03/U03-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U04",
+      "zh": "霜帆喷泉",
+      "en": "Frost Spring",
+      "revision": "U04-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U04-Frost-Spring.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 65,
+      "triangles": {
+        "near": 75932,
+        "mid": 17548,
+        "far": 2896,
+        "hull": 5698
+      },
+      "blenderBounds": [
+        [
+          -278.70513916015625,
+          -163.21356201171875,
+          -53.6059684753418
+        ],
+        [
+          316.0106506347656,
+          140.4559326171875,
+          159.63348388671875
+        ]
+      ],
+      "blenderCentre": [
+        18.653,
+        -11.379,
+        53.014
+      ],
+      "gltfCentre": [
+        18.653,
+        53.014,
+        11.379
+      ],
+      "sha256": {
+        "U04.blend": "594d0e4bbdad39455cbddf2789d30f8effe598db099ff68b09763ce61df95ddb",
+        "U04-near.glb": "ee054b5bcaca37c115f4f1f752726fa3f82cd2a8fb02804d701be88649e49740",
+        "U04-mid.glb": "6205704cc1efff16b79f81517fcf71cc79c8356c1b745ff937d57bb9fd1a927d",
+        "U04-far.glb": "b184293d7578e6df6dc3039f7421de39a3491cd1fd98263e57614c7b46f742ec",
+        "U04-hull.glb": "93731350bc65310570e7acd52024fd174e529db9ee4b0065b9308604e78ec28d"
+      },
+      "sizeBytes": 19104913,
+      "archiveSHA256": "2ac025bf88ef49f8cfdc52ce045ff4149415bd96e50b108634d25e6a5c1b06bd",
+      "previews": [
+        "previews/U04/U04-1.jpg",
+        "previews/U04/U04-2.jpg",
+        "previews/U04/U04-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U05",
+      "zh": "潮裂冰架",
+      "en": "Fractured Ice Shelf",
+      "revision": "U05-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U05-Fractured-Ice-Shelf.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 517,
+      "triangles": {
+        "near": 456718,
+        "mid": 109330,
+        "far": 18372,
+        "hull": 43904
+      },
+      "blenderBounds": [
+        [
+          -6187.03466796875,
+          -2692.52587890625,
+          -988.2748413085938
+        ],
+        [
+          5551.0830078125,
+          3276.732177734375,
+          872.844482421875
+        ]
+      ],
+      "blenderCentre": [
+        -317.976,
+        292.103,
+        -57.715
+      ],
+      "gltfCentre": [
+        -317.976,
+        -57.715,
+        -292.103
+      ],
+      "sha256": {
+        "U05.blend": "5475751f1a75b33727164646ded369f9b85825015b8d5139cd5e02b9776a31f9",
+        "U05-near.glb": "9c78094835f2b0218e062a2366848e6780f2867eb64904eb8512d636ca6deda8",
+        "U05-mid.glb": "c55d6b0177da63b50dafa45dca9ed05a812816be1138d528bc83bac4e2cb0d43",
+        "U05-far.glb": "5c5b3f68e39ca48196e5af09bafdb5a3225480cef345774580267c5202c16097",
+        "U05-hull.glb": "6e5a4f6ac1fd50deee827413fcf656bd11548803a1abb6a10eac2daef3da268c"
+      },
+      "sizeBytes": 36540579,
+      "archiveSHA256": "899313bdff1d6825de1d6d095abb9bc3db0bf3f93d644670f219133b62a4271b",
+      "previews": [
+        "previews/U05/U05-3.jpg",
+        "previews/U05/U05-1.jpg",
+        "previews/U05/U05-2.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U06",
+      "zh": "长泊环港",
+      "en": "Long Berth",
+      "revision": "U06-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U06-Long-Berth.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 697,
+      "triangles": {
+        "near": 212112,
+        "mid": 108776,
+        "far": 23276,
+        "hull": 23276
+      },
+      "blenderBounds": [
+        [
+          -2695.234130859375,
+          -728.0,
+          -2457.51416015625
+        ],
+        [
+          2592.41357421875,
+          729.0478515625,
+          2609.06982421875
+        ]
+      ],
+      "blenderCentre": [
+        -51.41,
+        0.524,
+        75.778
+      ],
+      "gltfCentre": [
+        -51.41,
+        75.778,
+        -0.524
+      ],
+      "sha256": {
+        "U06.blend": "5e643bef85f890ade42b84105c8f11b94413b5c8385db204528b16944713d342",
+        "U06-near.glb": "02a6f425c002f05909b03dbd681b1d8af129aef5cdbfe34ef1497346bd9cf8ba",
+        "U06-mid.glb": "476a1a31174a49528f0ca66dd0244a41948b7512909780d4e5468ff1df03d9c5",
+        "U06-far.glb": "fc39212a8644b273e68c8d0a6cb54952d924c5f2d2adcc0a0eecd565e48cb066",
+        "U06-hull.glb": "8b7ee1a2c8523dc7eb5227ad69b395cd8a305c7aa240d881d96ec928b742e846"
+      },
+      "sizeBytes": 8567186,
+      "archiveSHA256": "2220b0b1011bce78fa32f227ef93ab972043cd6c7395619c30526ffdbc968a76",
+      "previews": [
+        "previews/U06/U06-1.jpg",
+        "previews/U06/U06-2.jpg",
+        "previews/U06/U06-3.jpg"
+      ],
+      "category": "orbital"
+    },
+    {
+      "id": "U07",
+      "zh": "轨道拖船",
+      "en": "Orbital Tug",
+      "revision": "U07-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U07-Orbital-Tug.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 36,
+      "triangles": {
+        "near": 6552,
+        "mid": 3972,
+        "far": 1020,
+        "hull": 1020
+      },
+      "blenderBounds": [
+        [
+          -45.93000030517578,
+          -78.69999694824219,
+          -24.0
+        ],
+        [
+          45.93000030517578,
+          67.0,
+          49.0
+        ]
+      ],
+      "blenderCentre": [
+        0.0,
+        -5.85,
+        12.5
+      ],
+      "gltfCentre": [
+        0.0,
+        12.5,
+        5.85
+      ],
+      "sha256": {
+        "U07.blend": "0afcdfea3a62b80661a1fdd30e17fb8a110f48470c7b8f4999b0d95ad39dfdda",
+        "U07-near.glb": "1a6c8953cc06d402c5e1dca27ad5eaae2bb6a28a01e7fb30718c8f52a7699c12",
+        "U07-mid.glb": "67fad7f318ee5c9ed3d62b20a9d308743e94ba8a5b4052b75e752f72122ae528",
+        "U07-far.glb": "74af6284e4abc8b9876ca7332224de37ad36cec6e0c92819f1db49dec90f9159",
+        "U07-hull.glb": "5c93be694be73f909325236c736bbb8dafbb3fc191661ca089893fdb67e911c4"
+      },
+      "sizeBytes": 393617,
+      "archiveSHA256": "8b2e075b2f16566f01c4bbb7e0641be71461a250e2085ddda325263a7c6552e0",
+      "previews": [
+        "previews/U07/U07-1.jpg",
+        "previews/U07/U07-2.jpg",
+        "previews/U07/U07-3.jpg"
+      ],
+      "category": "orbital"
+    },
+    {
+      "id": "U08",
+      "zh": "长夜台天线阵",
+      "en": "Polar Array",
+      "revision": "U08-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U08-Polar-Array.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 296,
+      "triangles": {
+        "near": 215404,
+        "mid": 118800,
+        "far": 32320,
+        "hull": 32320
+      },
+      "blenderBounds": [
+        [
+          -1927.7352294921875,
+          -1255.0,
+          -48.05000305175781
+        ],
+        [
+          1914.529541015625,
+          1740.990966796875,
+          1026.5955810546875
+        ]
+      ],
+      "blenderCentre": [
+        -6.603,
+        242.995,
+        489.273
+      ],
+      "gltfCentre": [
+        -6.603,
+        489.273,
+        -242.995
+      ],
+      "sha256": {
+        "U08.blend": "19c3f17caf47c9bfb4619d9d602c76bf674073e130df7fc07cbeaa8c4ed5416d",
+        "U08-near.glb": "27a2565ca233dfd6fac17ac4b51a13d52e7176996469ba81ba40b2948df958e9",
+        "U08-mid.glb": "64c12c3b8fd793f50840480d448c5a1cd92dffd5eca09ecb5f4c1748dc9e3a4a",
+        "U08-far.glb": "737d912a5bf62cdeab82a2e6e461f2c0145fb3915db510cbc06e10a8ce5756dd",
+        "U08-hull.glb": "346513592a40d8ddc27182625f12d30da9e16be05972ed0f8d59c7736c209c8d"
+      },
+      "sizeBytes": 13584837,
+      "archiveSHA256": "6644e6c5082260886c37dbc8c39c23486b9a259a30fa8f05544c31acf144d1d6",
+      "previews": [
+        "previews/U08/U08-1.jpg",
+        "previews/U08/U08-2.jpg",
+        "previews/U08/U08-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U09",
+      "zh": "潮镜海拱",
+      "en": "Sea Arch",
+      "revision": "U09-v05",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U09-Sea-Arch.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 30,
+      "triangles": {
+        "near": 1160642,
+        "mid": 306612,
+        "far": 39678,
+        "hull": 39678
+      },
+      "blenderBounds": [
+        [
+          -2313.3623046875,
+          -1234.5294189453125,
+          -416.2911376953125
+        ],
+        [
+          1729.218505859375,
+          1770.7659912109375,
+          1000.468017578125
+        ]
+      ],
+      "blenderCentre": [
+        -292.072,
+        268.118,
+        292.088
+      ],
+      "gltfCentre": [
+        -292.072,
+        292.088,
+        -268.118
+      ],
+      "sha256": {
+        "U09.blend": "a335400ebe7c4a9150ad58afda24eaee9f1af3a89b06064a0753040becef5f08",
+        "U09-near.glb": "1b66001cb4e56af6ce56ee376781c71c3a4a78cf6736f19bc59157aa235a54d2",
+        "U09-mid.glb": "7486a05262066a168e970c2fd859d95a906f515ea9ef41b6176f17403049fbd0",
+        "U09-far.glb": "3c553629f14b1fd66dc2f4a12729affefe161371ccbbe893b91db3df301833fa",
+        "U09-hull.glb": "64f936b590cfc917117213480bc0a2577721961dfc95e5f069d6b010128cc0ec"
+      },
+      "sizeBytes": 97706584,
+      "archiveSHA256": "fccee3b43594192307f9c52aacdf89d2f97c282bc3c1bd3d74232ba7a1e10f4c",
+      "previews": [
+        "previews/U09/U09-1.jpg",
+        "previews/U09/U09-2.jpg",
+        "previews/U09/U09-3.jpg"
+      ],
+      "category": "coast"
+    },
+    {
+      "id": "U10",
+      "zh": "风琴岬",
+      "en": "Organ Cape",
+      "revision": "U10-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U10-Organ-Cape.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 38,
+      "triangles": {
+        "near": 724464,
+        "mid": 298022,
+        "far": 69100,
+        "hull": 69100
+      },
+      "blenderBounds": [
+        [
+          1158.113037109375,
+          576.626708984375,
+          -511.77734375
+        ],
+        [
+          6210.37841796875,
+          7518.27783203125,
+          1246.4276123046875
+        ]
+      ],
+      "blenderCentre": [
+        3684.246,
+        4047.452,
+        367.325
+      ],
+      "gltfCentre": [
+        3684.246,
+        367.325,
+        -4047.452
+      ],
+      "sha256": {
+        "U10.blend": "e516b0e3b313945c5f54aa5a52c1193c63a2f0c5a518c427a4feab7b59e01e97",
+        "U10-near.glb": "c6551e72a4ce418efbcd07e4b8f1802c0175f456c0d8d35c37c754c2cef8271c",
+        "U10-mid.glb": "40ad4f5c34fb65d4aa64f355f0d3656f7c1d22ed260d3f0164c4bcf1e88ec7fb",
+        "U10-far.glb": "d2e1f686ec0c40c055b5c15d5b52dd0c1f3415f63a725070902fbb522729c2ae",
+        "U10-hull.glb": "9304ae376824d77630d99d150a45d391dae25e1a73d7427d0da222c50095e003"
+      },
+      "sizeBytes": 72492953,
+      "archiveSHA256": "60d4420ab24c2a15463b67fd2ca2c98bec407f5af379af6891c4c00ddf30e824",
+      "previews": [
+        "previews/U10/U10-1.jpg",
+        "previews/U10/U10-2.jpg",
+        "previews/U10/U10-3.jpg"
+      ],
+      "category": "coast"
+    },
+    {
+      "id": "U11",
+      "zh": "蓝洞潟湖",
+      "en": "Blue Lagoon",
+      "revision": "U11-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U11-Blue-Lagoon.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 51,
+      "triangles": {
+        "near": 725990,
+        "mid": 207032,
+        "far": 38398,
+        "hull": 38398
+      },
+      "blenderBounds": [
+        [
+          -7787.037109375,
+          1517.912353515625,
+          -513.2675170898438
+        ],
+        [
+          -1913.6495361328125,
+          6674.31005859375,
+          475.5863037109375
+        ]
+      ],
+      "blenderCentre": [
+        -4850.343,
+        4096.111,
+        -18.841
+      ],
+      "gltfCentre": [
+        -4850.343,
+        -18.841,
+        -4096.111
+      ],
+      "sha256": {
+        "U11.blend": "3d73280d5a7558568a2be9147321cae9f80efcb510e137c8750ecb64e417cac3",
+        "U11-near.glb": "32cd341b7c9645abaf6a6450cbb1a86f8dff97131a38734888ca2813eb79e4fd",
+        "U11-mid.glb": "423a5fda0a0a27f5ed2da9a82f2ab2392f3ee72f5f09dcb6de4cbbc99efe315a",
+        "U11-far.glb": "63d667814b2ec0226bf6e61849b521a595637f43ed39104b9164b34405c25896",
+        "U11-hull.glb": "8f833f719ce911d44c6214d14a06d45b482ddb5b678875292bbcbd0e6c754c6e"
+      },
+      "sizeBytes": 68051364,
+      "archiveSHA256": "6e50d961fb0715532c4cd5ccb6f34b163a79b329a409cc6f9f4406c22c6dfff1",
+      "previews": [
+        "previews/U11/U11-1.jpg",
+        "previews/U11/U11-2.jpg",
+        "previews/U11/U11-3.jpg"
+      ],
+      "category": "coast"
+    },
+    {
+      "id": "U12",
+      "zh": "烬脊火山颈",
+      "en": "Volcanic Neck",
+      "revision": "U12-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U12-Volcanic-Neck.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 14,
+      "triangles": {
+        "near": 59754,
+        "mid": 36314,
+        "far": 18108,
+        "hull": 18108
+      },
+      "blenderBounds": [
+        [
+          -1023.4168701171875,
+          -300.418212890625,
+          -45.28387451171875
+        ],
+        [
+          2153.8935546875,
+          2482.447021484375,
+          1948.246826171875
+        ]
+      ],
+      "blenderCentre": [
+        565.238,
+        1091.014,
+        951.481
+      ],
+      "gltfCentre": [
+        565.238,
+        951.481,
+        -1091.014
+      ],
+      "sha256": {
+        "U12.blend": "80203a14d1d93fa2da21dbf9fa3f0bf981ff701945ec9210d761a2f17af73482",
+        "U12-near.glb": "defdee8c32fcd100f3adf51e40b870fa4250f36baaf1a11c2f89e61c7fb0695d",
+        "U12-mid.glb": "5f688b294be425fa2ec0f8917b8f347e813bdbfa1f8a2341f1fadc8e46d196cd",
+        "U12-far.glb": "dbfc62c3cdf869330c9d799dca6317ad02763a306f1513049a205e807342eb7a",
+        "U12-hull.glb": "678288232edf98014aa810b328903bec450a900c804f0cae1b88f615ba9ae9db"
+      },
+      "sizeBytes": 21908757,
+      "archiveSHA256": "d46dfd8ff00d9002034ad03f5793b1f87a0077f93f908fa58b4396bcbff84f55",
+      "previews": [
+        "previews/U12/U12-2.jpg",
+        "previews/U12/U12-1.jpg",
+        "previews/U12/U12-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U13",
+      "zh": "冷却熔岩岛",
+      "en": "Lava Islands",
+      "revision": "U13-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U13-Lava-Islands.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 54,
+      "triangles": {
+        "near": 175848,
+        "mid": 131948,
+        "far": 41100,
+        "hull": 41100
+      },
+      "blenderBounds": [
+        [
+          -3995.904296875,
+          -8670.3369140625,
+          -125.24420166015625
+        ],
+        [
+          4137.3876953125,
+          3944.13525390625,
+          4736.2255859375
+        ]
+      ],
+      "blenderCentre": [
+        70.742,
+        -2363.101,
+        2305.491
+      ],
+      "gltfCentre": [
+        70.742,
+        2305.491,
+        2363.101
+      ],
+      "sha256": {
+        "U13.blend": "56ec66894f217620770cc06ea23689a3ca14145050362c28cec86d872a56f84f",
+        "U13-near.glb": "0d05e777d2bb2e8063d68c1bd9d16a8a41ada6ff4d1e31eb378c86ca9c20241e",
+        "U13-mid.glb": "ba645c4f0ecfb8f077b6f120381170705ce5164dca2511e044a91cc29967c70c",
+        "U13-far.glb": "2bad4b4b9093fd9a764c281790e4a7ada817ce435a598f87a1c13e80cc3531c7",
+        "U13-hull.glb": "46110737cf3929f1be78de645046b45bb25ee57a9f86de11b1bf66e3c6501ba5"
+      },
+      "sizeBytes": 34108647,
+      "archiveSHA256": "37497a1b13d9e458633d7e579ab6ac1f51f71a91d99f781b72cbf91ab51111a5",
+      "previews": [
+        "previews/U13/U13-1.jpg",
+        "previews/U13/U13-2.jpg",
+        "previews/U13/U13-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U14",
+      "zh": "地热电站",
+      "en": "Geothermal Plant",
+      "revision": "U14-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U14-Geothermal-Plant.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 89,
+      "triangles": {
+        "near": 119476,
+        "mid": 67452,
+        "far": 15188,
+        "hull": 15188
+      },
+      "blenderBounds": [
+        [
+          -695.0,
+          -698.5,
+          -52.0
+        ],
+        [
+          587.0,
+          698.5,
+          557.0
+        ]
+      ],
+      "blenderCentre": [
+        -54.0,
+        0.0,
+        252.5
+      ],
+      "gltfCentre": [
+        -54.0,
+        252.5,
+        -0.0
+      ],
+      "sha256": {
+        "U14.blend": "6a00a77be56ced7da02bb69df2ddd2146a7a5bf0c0880a916570d227283ca070",
+        "U14-near.glb": "09a7259914d8d8bdfa47ca8dabe78a990b3e003016e574d3b71dd33ae657891c",
+        "U14-mid.glb": "6fe716c2a65db9416b5f1c534f1cf8e03a0a63bc0aa80b188769f69e35a7a935",
+        "U14-far.glb": "e4cc4588af2d43ef3e3d6c0e5de1eca777431f780b21e97b87985fa8a904e4d1",
+        "U14-hull.glb": "88ccaa3c3963874432d97105361cd0814ab287ea026e13e4242236236b5af481"
+      },
+      "sizeBytes": 6115198,
+      "archiveSHA256": "c39bc4c8a45d8fbff43b648c73dcb18792062c76942e634f1faeaacc4086973b",
+      "previews": [
+        "previews/U14/U14-1.jpg",
+        "previews/U14/U14-2.jpg",
+        "previews/U14/U14-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U15",
+      "zh": "风暴观测翼",
+      "en": "Storm Observatory",
+      "revision": "U15-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U15-Storm-Observatory.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 207,
+      "triangles": {
+        "near": 365544,
+        "mid": 102308,
+        "far": 32638,
+        "hull": 32638
+      },
+      "blenderBounds": [
+        [
+          -1430.699951171875,
+          -1074.296875,
+          -578.0
+        ],
+        [
+          1430.699951171875,
+          566.2743530273438,
+          371.5494079589844
+        ]
+      ],
+      "blenderCentre": [
+        0.0,
+        -254.011,
+        -103.225
+      ],
+      "gltfCentre": [
+        0.0,
+        -103.225,
+        254.011
+      ],
+      "sha256": {
+        "U15.blend": "dd6ef3bd99213e5056b9f67bd2ae96ea790a111193cc1bcea1fb86bf6df7d53c",
+        "U15-near.glb": "19ab3229ecd4b8bc872780030e6e9e2bfa65816e77786d9a7b57adcc9f75a478",
+        "U15-mid.glb": "840b1c335fb618fc2c96500cf25a205c98b2e47ea13f37e3e0a6a5d1dcfae39c",
+        "U15-far.glb": "a4cfb990b8f1e945ad2d20d5399247f4c64d6394a2d957ea863c62bc2ec1fec2",
+        "U15-hull.glb": "9acc52f7284104cadefc0982417cc2a9e8de53d0da0fff5c65982537fa7070ba"
+      },
+      "sizeBytes": 18148622,
+      "archiveSHA256": "73c9eca675f9f7b599f302809091117969d7fc7a82ef8b75d91590492a07e619",
+      "previews": [
+        "previews/U15/U15-1.jpg",
+        "previews/U15/U15-2.jpg",
+        "previews/U15/U15-3.jpg"
+      ],
+      "category": "clouds"
+    },
+    {
+      "id": "U16",
+      "zh": "气象探空气球",
+      "en": "Weather Balloon",
+      "revision": "U16-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U16-Weather-Balloon.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 110,
+      "triangles": {
+        "near": 80252,
+        "mid": 32680,
+        "far": 13000,
+        "hull": 13000
+      },
+      "blenderBounds": [
+        [
+          -133.0021209716797,
+          -184.42047119140625,
+          -246.0
+        ],
+        [
+          208.0,
+          184.42047119140625,
+          475.0
+        ]
+      ],
+      "blenderCentre": [
+        37.499,
+        0.0,
+        114.5
+      ],
+      "gltfCentre": [
+        37.499,
+        114.5,
+        -0.0
+      ],
+      "sha256": {
+        "U16.blend": "54c9352402457ab1dd1590d4ee9a3e602698cda1d878f12c9d1fa5c81241c657",
+        "U16-near.glb": "5098746604347876000508878bcba5acbb3d1f93f36fa3bba65c4ef2245b80a8",
+        "U16-mid.glb": "4eb24bdfcef9e090230d7b2a3a94803b7ea29a2e607de5c7177f929433f818a6",
+        "U16-far.glb": "1c7738f07ccd962d67a485edf7c011dfb386e7c8614d7950d19401acc12a79ec",
+        "U16-hull.glb": "f26c801ac3b3168e4796c10fe6625a179195e5a7a2967d82f62b45782705406d"
+      },
+      "sizeBytes": 4681597,
+      "archiveSHA256": "0c26c0ad5ab7f8ae693c6bb9a79ce3164cdbc4f7276d1144fb63f480ccfd98a7",
+      "previews": [
+        "previews/U16/U16-1.jpg",
+        "previews/U16/U16-2.jpg",
+        "previews/U16/U16-3.jpg"
+      ],
+      "category": "clouds"
+    },
+    {
+      "id": "U17",
+      "zh": "长晷风蚀岩",
+      "en": "Windcut Sandstone",
+      "revision": "U17-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U17-Windcut-Sandstone.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 17,
+      "triangles": {
+        "near": 592866,
+        "mid": 170490,
+        "far": 34588,
+        "hull": 34588
+      },
+      "blenderBounds": [
+        [
+          -5629.2666015625,
+          -5840.369140625,
+          -79.92083740234375
+        ],
+        [
+          4394.05859375,
+          3862.54638671875,
+          1853.185546875
+        ]
+      ],
+      "blenderCentre": [
+        -617.604,
+        -988.911,
+        886.632
+      ],
+      "gltfCentre": [
+        -617.604,
+        886.632,
+        988.911
+      ],
+      "sha256": {
+        "U17.blend": "7b4b8272d38ae19f098e7b1ed10ba333f60f9a33668567f827d2cb5a7509563f",
+        "U17-near.glb": "acf0dbfb661bc56d3578f044e3ea3d64fc856d345e2860818c43eefd0cb946f2",
+        "U17-mid.glb": "7d8954ec415666df0a24cb7dd39598e78da8bd39065ab4248c4fcae2d1883409",
+        "U17-far.glb": "80ebe5203726dbad6fb6a456d0f139eda29af16c2b6ae67af9a799f20e8710cf",
+        "U17-hull.glb": "66eedd3749734733591c14901096822cce9c82a5b2fa943a6cd2b60f63cf50d6"
+      },
+      "sizeBytes": 61174164,
+      "archiveSHA256": "4a9d01d5ef6ae93f64060e00196a13f151213f08e4e3d63cec24d88c326eee76",
+      "previews": [
+        "previews/U17/U17-3.jpg",
+        "previews/U17/U17-1.jpg",
+        "previews/U17/U17-2.jpg"
+      ],
+      "category": "salt"
+    },
+    {
+      "id": "U18",
+      "zh": "沉降子午环",
+      "en": "Sunken Meridian",
+      "revision": "U18-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U18-Sunken-Meridian.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 266,
+      "triangles": {
+        "near": 131952,
+        "mid": 73548,
+        "far": 11268,
+        "hull": 11268
+      },
+      "blenderBounds": [
+        [
+          -1749.07861328125,
+          -1750.787109375,
+          -140.8000030517578
+        ],
+        [
+          1749.530029296875,
+          1750.7635498046875,
+          612.404052734375
+        ]
+      ],
+      "blenderCentre": [
+        0.226,
+        -0.012,
+        235.802
+      ],
+      "gltfCentre": [
+        0.226,
+        235.802,
+        0.012
+      ],
+      "sha256": {
+        "U18.blend": "0e5a5e59b53f554db43e9c57267f2da14d4bfadeb07c170759a90cf1aa010744",
+        "U18-near.glb": "b83ee1a3de5664b6a655b11b55398cffa5180b17333c13b4e3b2f6a8c6630963",
+        "U18-mid.glb": "604d5225b0391f5d6157a7c8bfb9bc42c8c71fa2c1b0d4e72381a13fc91181c1",
+        "U18-far.glb": "84e59faac7b75483d5f0dbaee84499bb7ca9ba385593daeb4bc4977de1a8f8d5",
+        "U18-hull.glb": "630fe183eae825f6474da00ab2d14e73643a46b6970c0c43512781ae82b20113"
+      },
+      "sizeBytes": 8464643,
+      "archiveSHA256": "e69a2e69f9ab1252a12ef1bea6e8769dea5ee81d003b9b52868b325d508c5c8a",
+      "previews": [
+        "previews/U18/U18-2.jpg",
+        "previews/U18/U18-1.jpg",
+        "previews/U18/U18-3.jpg"
+      ],
+      "category": "salt"
+    },
+    {
+      "id": "U19",
+      "zh": "断裂接收塔",
+      "en": "Broken Receiver",
+      "revision": "U19-v04",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U19-Broken-Receiver.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 79,
+      "triangles": {
+        "near": 109452,
+        "mid": 56340,
+        "far": 21508,
+        "hull": 21508
+      },
+      "blenderBounds": [
+        [
+          2838.4345703125,
+          -3649.5048828125,
+          28.768875122070312
+        ],
+        [
+          4673.8701171875,
+          -2461.0830078125,
+          1135.6165771484375
+        ]
+      ],
+      "blenderCentre": [
+        3756.152,
+        -3055.294,
+        582.193
+      ],
+      "gltfCentre": [
+        3756.152,
+        582.193,
+        3055.294
+      ],
+      "sha256": {
+        "U19.blend": "af4ed611cbd1946c997c392b04361c52539d1a2d1b143d409414801d2af23e98",
+        "U19-near.glb": "312d75e852edefae8ab175343ea3c1d360c91620d6f1e2cf0ee5bd706d05ac3c",
+        "U19-mid.glb": "4c18243b4aefded74d5a2f6a942052473842a9fef0ac884c2aa7fcadfc7809c2",
+        "U19-far.glb": "5263a7dab6be449d1aef9b47c50fbfcae8dc125ad2c93953f01a4785924966f8",
+        "U19-hull.glb": "464327ce28534fa9880738e6ef66d5d301a876f1d2f5f6b475a10b7480037582"
+      },
+      "sizeBytes": 7688843,
+      "archiveSHA256": "fbe565b0acfd9097280ce83f24f9d0fc0b3ad91ead5fb7a87c77b3793c2252e5",
+      "previews": [
+        "previews/U19/U19-1.jpg",
+        "previews/U19/U19-2.jpg",
+        "previews/U19/U19-3.jpg"
+      ],
+      "category": "orbital"
+    },
+    {
+      "id": "U20",
+      "zh": "星盘反射镜阵",
+      "en": "Astrolabe Mirrors",
+      "revision": "U20-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U20-Astrolabe-Mirrors.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 228,
+      "triangles": {
+        "near": 514208,
+        "mid": 190248,
+        "far": 46104,
+        "hull": 46104
+      },
+      "blenderBounds": [
+        [
+          -3305.18798828125,
+          -1287.3636474609375,
+          -3186.4091796875
+        ],
+        [
+          3226.8916015625,
+          1573.9249267578125,
+          3388.655029296875
+        ]
+      ],
+      "blenderCentre": [
+        -39.148,
+        143.281,
+        101.123
+      ],
+      "gltfCentre": [
+        -39.148,
+        101.123,
+        -143.281
+      ],
+      "sha256": {
+        "U20.blend": "a732cdb6d2b5775564c6dca8950bf0b98b14e2f341b2dc5aaf743ebbe0df8420",
+        "U20-near.glb": "8a53c73ec89873f1c581ecf282757fcacf1344bcecf31989d718c41ad4902deb",
+        "U20-mid.glb": "b8c9faa1c2ab576120d3c14e029cc846720b4c6de82ae399a9b22eac6d6aa307",
+        "U20-far.glb": "6b105d874c607ac90ef9b547384aab2ebeb7b42c872a4c321b0c6e10cada9d79",
+        "U20-hull.glb": "305db7da1baf84b8f592532716e58fa15dd42cb9f39e8e4237242d68d1f4c204"
+      },
+      "sizeBytes": 30352936,
+      "archiveSHA256": "d391819324d47077704f6670af998497c97f8bf2b64e30e27e997a86423ecdeb",
+      "previews": [
+        "previews/U20/U20-1.jpg",
+        "previews/U20/U20-2.jpg",
+        "previews/U20/U20-3.jpg"
+      ],
+      "category": "orbital"
+    },
+    {
+      "id": "U21",
+      "zh": "双环干涉站",
+      "en": "Twin Ring Station",
+      "revision": "U21-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U21-Twin-Ring-Station.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 285,
+      "triangles": {
+        "near": 113332,
+        "mid": 40888,
+        "far": 18252,
+        "hull": 18252
+      },
+      "blenderBounds": [
+        [
+          -879.9542846679688,
+          -360.0,
+          -903.0942993164062
+        ],
+        [
+          879.9542846679688,
+          1822.0,
+          899.6460571289062
+        ]
+      ],
+      "blenderCentre": [
+        0.0,
+        731.0,
+        -1.724
+      ],
+      "gltfCentre": [
+        0.0,
+        -1.724,
+        -731.0
+      ],
+      "sha256": {
+        "U21.blend": "449ab51a65c345a1d5b06eec2b8a03e6fb7a017f0953b7d822e30575fc22d4a2",
+        "U21-near.glb": "d5c9727d96163a14f31bff3d1b876c07b4868e119ddc96d8a563d8aadc1fcdf8",
+        "U21-mid.glb": "ad5e86008067ca1d4007159bb4ea52b0f54d45ee6d84bf3fa472c1f5e92f936e",
+        "U21-far.glb": "72e40d350fc57ad17429707c1981250cdd0d355113356849692198ceb6d70455",
+        "U21-hull.glb": "d51540c465cc706d6fa7dbba2b8c42c3763dff592b04541fffba81165b1346ae"
+      },
+      "sizeBytes": 5351188,
+      "archiveSHA256": "b11c9d33d8968633a5b5167da5eee72d5445c924d42c9f633ef3016be78624e4",
+      "previews": [
+        "previews/U21/U21-1.jpg",
+        "previews/U21/U21-2.jpg",
+        "previews/U21/U21-3.jpg"
+      ],
+      "category": "orbital"
+    },
+    {
+      "id": "U22",
+      "zh": "校准艇",
+      "en": "Calibration Tender",
+      "revision": "U22-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U22-Calibration-Tender.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 47,
+      "triangles": {
+        "near": 70460,
+        "mid": 21592,
+        "far": 6460,
+        "hull": 6460
+      },
+      "blenderBounds": [
+        [
+          -387.1869201660156,
+          -394.2481384277344,
+          -375.2493591308594
+        ],
+        [
+          452.69403076171875,
+          314.0,
+          153.4031219482422
+        ]
+      ],
+      "blenderCentre": [
+        32.754,
+        -40.124,
+        -110.923
+      ],
+      "gltfCentre": [
+        32.754,
+        -110.923,
+        40.124
+      ],
+      "sha256": {
+        "U22.blend": "9c8bdd72a8e3dcbcae02f91801c60b7b9f905b39106b425f53ce7be891069714",
+        "U22-near.glb": "a485f106c337f4ce36aedf380bbcf20d576a08b30b24fb9a79e70b22137ab820",
+        "U22-mid.glb": "5424b6677b967b472012e4bab8f927b49d789fa79a7808623998757371dcd320",
+        "U22-far.glb": "383948bee7cdc07cff95d32dc53b0e881ef3792e78b53e6f73889636845864eb",
+        "U22-hull.glb": "3955a30e4d36d02b138b60f717a15b3d3abdd605354847a9c6182fcda8a6301b"
+      },
+      "sizeBytes": 4129618,
+      "archiveSHA256": "f00a64e3031d32f9769286d45486bb1e45db02540108c05d042d0fc496edcb1a",
+      "previews": [
+        "previews/U22/U22-1.jpg",
+        "previews/U22/U22-2.jpg",
+        "previews/U22/U22-3.jpg"
+      ],
+      "category": "orbital"
+    },
+    {
+      "id": "U23",
+      "zh": "长眼干涉仪",
+      "en": "Long Eye Interferometer",
+      "revision": "U23-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U23-Long-Eye-Interferometer.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 277,
+      "triangles": {
+        "near": 163732,
+        "mid": 61772,
+        "far": 22132,
+        "hull": 22132
+      },
+      "blenderBounds": [
+        [
+          -4051.0,
+          -622.7060546875,
+          -923.7360229492188
+        ],
+        [
+          4051.0,
+          428.47210693359375,
+          737.5211791992188
+        ]
+      ],
+      "blenderCentre": [
+        0.0,
+        -97.117,
+        -93.107
+      ],
+      "gltfCentre": [
+        0.0,
+        -93.107,
+        97.117
+      ],
+      "sha256": {
+        "U23.blend": "aeb3e5fb7673fe55348d53d3ba2cf70615f5ff479680a80e4ef632017f382060",
+        "U23-near.glb": "51fc286da9ebd36130f9247195a8f0e07ea426384a46efe03a32e8164a5bc3e3",
+        "U23-mid.glb": "3686eee222c9d3b2ce7afe25fbcf814399fd057f4c83269a941f958a6ca2a14d",
+        "U23-far.glb": "065cf91e0176bcaa4d20a5bcc5a8f2b55135a3973be9aed12db1874c3d93ac6d",
+        "U23-hull.glb": "54916d8dd777db8a6c4cec9cf4f5ef23a0b814fed182dfa884b66b1c79d2af1b"
+      },
+      "sizeBytes": 6533203,
+      "archiveSHA256": "80c7e62bed84e4b861f2a494d7b6db21b88590be03c845cb2eee27c961abd82d",
+      "previews": [
+        "previews/U23/U23-2.jpg",
+        "previews/U23/U23-1.jpg",
+        "previews/U23/U23-3.jpg"
+      ],
+      "category": "orbital"
+    },
+    {
+      "id": "U24",
+      "zh": "离心环残骸",
+      "en": "Centrifuge Wreck",
+      "revision": "U24-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U24-Centrifuge-Wreck.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 362,
+      "triangles": {
+        "near": 189648,
+        "mid": 100656,
+        "far": 45432,
+        "hull": 45432
+      },
+      "blenderBounds": [
+        [
+          -1817.1258544921875,
+          -1142.8712158203125,
+          -2084.4521484375
+        ],
+        [
+          2010.406494140625,
+          363.41265869140625,
+          2135.173828125
+        ]
+      ],
+      "blenderCentre": [
+        96.64,
+        -389.729,
+        25.361
+      ],
+      "gltfCentre": [
+        96.64,
+        25.361,
+        389.729
+      ],
+      "sha256": {
+        "U24.blend": "d0d90ee2163d94df968988610533b865d46f06b78a7916952971125ce612585c",
+        "U24-near.glb": "f4ade865abb0ec3f416135615838805b46d218227728aab2929044f274cc3300",
+        "U24-mid.glb": "ba0fd1411dbe5f4e76e5505bc4a829092973c0fec905fcf90ab881408af97b7c",
+        "U24-far.glb": "827e321adba6bd803c0db2e3f33f196fe58d3eb5c5ed292749c2c26252f6dc5b",
+        "U24-hull.glb": "57ad6075c8fcc47eb5627730e4e440b794aae91924e7480143f5321c9ceef6c5"
+      },
+      "sizeBytes": 14217224,
+      "archiveSHA256": "e1e2b909235fed27b2273f7ff6f4a1e064671c2406f7f9b66a09f0d40b07a77b",
+      "previews": [
+        "previews/U24/U24-1.jpg",
+        "previews/U24/U24-2.jpg",
+        "previews/U24/U24-3.jpg"
+      ],
+      "category": "orbital"
+    },
+    {
+      "id": "U25",
+      "zh": "漂浮舱段",
+      "en": "Drifting Modules",
+      "revision": "U25-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U25-Drifting-Modules.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 33,
+      "triangles": {
+        "near": 44228,
+        "mid": 29496,
+        "far": 14260,
+        "hull": 14260
+      },
+      "blenderBounds": [
+        [
+          340.413330078125,
+          -937.0,
+          782.02392578125
+        ],
+        [
+          2368.045166015625,
+          604.0,
+          2639.0
+        ]
+      ],
+      "blenderCentre": [
+        1354.229,
+        -166.5,
+        1710.512
+      ],
+      "gltfCentre": [
+        1354.229,
+        1710.512,
+        166.5
+      ],
+      "sha256": {
+        "U25.blend": "3ed860043affcec838ab42280e9f1d302461348739d2e7878b4ee946693afcc7",
+        "U25-near.glb": "8ed13c18ce559dab86be3b04312ac260c10bb3c997adaf82bb93900a40d944ce",
+        "U25-mid.glb": "8b9ff82f68e0965b73e17a6cd4c02cc263c225e751507210f25ee80aea8589b0",
+        "U25-far.glb": "e49176a3d7e253ed83b37d05fdcd75fd290d16629e0755cfea64110584067962",
+        "U25-hull.glb": "fdaebcb541f3c32fa80c9ae3ce0e4f3315cbb257c4c35d5e9747a96142d44b77"
+      },
+      "sizeBytes": 3034707,
+      "archiveSHA256": "d3444e86f4e2e07fd01021f6725512cfc98806b56f8a35e69c77aee33e0f8189",
+      "previews": [
+        "previews/U25/U25-3.jpg",
+        "previews/U25/U25-1.jpg",
+        "previews/U25/U25-2.jpg"
+      ],
+      "category": "orbital"
+    },
+    {
+      "id": "U26",
+      "zh": "星环浮冰图集",
+      "en": "Ring Ice",
+      "revision": "U26-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U26-Ring-Ice.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 16,
+      "triangles": {
+        "near": 211656,
+        "mid": 39328,
+        "far": 9408,
+        "hull": 32904
+      },
+      "blenderBounds": [
+        [
+          -515.88427734375,
+          -98.83293151855469,
+          -500.12603759765625
+        ],
+        [
+          502.5359191894531,
+          111.36412048339844,
+          490.0067443847656
+        ]
+      ],
+      "blenderCentre": [
+        -6.674,
+        6.266,
+        -5.06
+      ],
+      "gltfCentre": [
+        -6.674,
+        -5.06,
+        -6.266
+      ],
+      "sha256": {
+        "U26.blend": "914579303c9000e46e8fa66ff3a5bbb91ecf184e38721330d6183232c7b4a855",
+        "U26-near.glb": "01ba823a000734864640f74d5651d198f77bb60f2bbb8b195d7593574990c442",
+        "U26-mid.glb": "4192f9e23d6305a755fa8fc6692e21e43483d4bb33e5771130f3c5de2cfd6efc",
+        "U26-far.glb": "330b518a18acd44731c6d419f7b669ac06fb5ee50988a403ee89ca6b8417d4cd",
+        "U26-hull.glb": "2685e478e3da74b1f02a44f9b6e47e7ef0ce5ddb64438c3f47a1c339d677116b"
+      },
+      "sizeBytes": 28031448,
+      "archiveSHA256": "9f5338e61b4f8f6d680c06b256b6993b81a0b9425b8741539be354fc210b0da4",
+      "previews": [
+        "previews/U26/U26-1.jpg",
+        "previews/U26/U26-2.jpg",
+        "previews/U26/U26-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U27",
+      "zh": "撞击坑冰穹",
+      "en": "Crater Ice Vault",
+      "revision": "U27-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U27-Crater-Ice-Vault.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 1288,
+      "triangles": {
+        "near": 646208,
+        "mid": 194920,
+        "far": 67008,
+        "hull": 89148
+      },
+      "blenderBounds": [
+        [
+          -4545.44384765625,
+          -6772.2109375,
+          -1618.8487548828125
+        ],
+        [
+          4859.91650390625,
+          6532.20849609375,
+          1551.60693359375
+        ]
+      ],
+      "blenderCentre": [
+        157.236,
+        -120.001,
+        -33.621
+      ],
+      "gltfCentre": [
+        157.236,
+        -33.621,
+        120.001
+      ],
+      "sha256": {
+        "U27.blend": "82acc14aec3809e23f247860a0d4657ccbd3c8f831cd99c51144d2a96cbc74eb",
+        "U27-near.glb": "f6a91cdab9fe4097ef758f8d166369952b32bb8eb233f9294e238ac87cf74c5f",
+        "U27-mid.glb": "658921fe7e83d6d6e05427b20c2921475db89f01ecbd168fe0dd11bb18f8e723",
+        "U27-far.glb": "f1087054f8cd17e721cfe805c1e43798a2fcc9950f229b0665f632b28a43a10a",
+        "U27-hull.glb": "50a05467578f194589477231b9012584eeede7502d71e8a01d116d34418df989"
+      },
+      "sizeBytes": 46301478,
+      "archiveSHA256": "592bf1ee8aba55b1038a0650d79d49fc06cc608ddfb5b77ed83b1a649d3cf050",
+      "previews": [
+        "previews/U27/U27-1.jpg",
+        "previews/U27/U27-2.jpg",
+        "previews/U27/U27-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U28",
+      "zh": "陨铁冠",
+      "en": "Meteorite Crown",
+      "revision": "U28-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U28-Meteorite-Crown.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 699,
+      "triangles": {
+        "near": 549728,
+        "mid": 128650,
+        "far": 64906,
+        "hull": 88836
+      },
+      "blenderBounds": [
+        [
+          -7516.78515625,
+          -7781.044921875,
+          12.982666015625
+        ],
+        [
+          7578.07470703125,
+          7007.7470703125,
+          4263.4599609375
+        ]
+      ],
+      "blenderCentre": [
+        30.645,
+        -386.649,
+        2138.221
+      ],
+      "gltfCentre": [
+        30.645,
+        2138.221,
+        386.649
+      ],
+      "sha256": {
+        "U28.blend": "492c4d10eed9ef5472c96b11d4fd81b926ba0d1547f5934774359d0f465bd4ec",
+        "U28-near.glb": "9b85ede1d2ee45947f4df58da785719367bf95893efc0d60f0c75024e948ae1a",
+        "U28-mid.glb": "c141c0975168e1ed0ac6b79cdf7056831544769a28257f4760f1a6eb447b0b3b",
+        "U28-far.glb": "b87f6f5952c6eea495de9c37a8943fe84fb1935748066aa00360e7a996aec9ef",
+        "U28-hull.glb": "a4884e0682cdb26feab8262e063772f7001fe05df87d9d891a64acde6770020a"
+      },
+      "sizeBytes": 41913842,
+      "archiveSHA256": "fcf9639091b00b63c6356f40567481334735afc57212d6867319a3228e90b55e",
+      "previews": [
+        "previews/U28/U28-1.jpg",
+        "previews/U28/U28-2.jpg",
+        "previews/U28/U28-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U29",
+      "zh": "冰原地貌图集",
+      "en": "Frost Landforms",
+      "revision": "U29-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U29-Frost-Landforms.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 24,
+      "triangles": {
+        "near": 218836,
+        "mid": 38956,
+        "far": 10916,
+        "hull": 25584
+      },
+      "blenderBounds": [
+        [
+          -691.80322265625,
+          -90.49168395996094,
+          -420.86090087890625
+        ],
+        [
+          699.377197265625,
+          88.7515640258789,
+          438.01019287109375
+        ]
+      ],
+      "blenderCentre": [
+        3.787,
+        -0.87,
+        8.575
+      ],
+      "gltfCentre": [
+        3.787,
+        8.575,
+        0.87
+      ],
+      "sha256": {
+        "U29.blend": "bb30f001be4bfbb20eadda48f857902f06fcf2b0ee9edf527714020e9ec628ba",
+        "U29-near.glb": "a28de745f19941a43d78a7ed9bfb1fa799b3c58924110b757c74c8cfc6556b5b",
+        "U29-mid.glb": "40cbf2e845898fab9e6ed775c88d28bfaf2e4fc7de52eb18e1f37f18f14dcef1",
+        "U29-far.glb": "c69b0424d973e38297d947af32f1f13ccd0d5017d294242c52e178ac69e813a8",
+        "U29-hull.glb": "34460000f623b829b58c0ab9bfc3f95a601a26df22147c8ee1ff9810c16ec06c"
+      },
+      "sizeBytes": 28152296,
+      "archiveSHA256": "d0d6b44c2f1b73ad7f441513970111289ef7a07cb16f95acf6ad202a9a637cc3",
+      "previews": [
+        "previews/U29/U29-2.jpg",
+        "previews/U29/U29-1.jpg",
+        "previews/U29/U29-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U30",
+      "zh": "南岸瀑崖",
+      "en": "Spillway Cliffs",
+      "revision": "U30-v04",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U30-Spillway-Cliffs.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 24,
+      "triangles": {
+        "near": 1372490,
+        "mid": 386114,
+        "far": 106722,
+        "hull": 106722
+      },
+      "blenderBounds": [
+        [
+          -3430.273193359375,
+          -2668.191650390625,
+          -685.772216796875
+        ],
+        [
+          3658.727783203125,
+          7722.171875,
+          2334.21923828125
+        ]
+      ],
+      "blenderCentre": [
+        114.227,
+        2526.99,
+        824.224
+      ],
+      "gltfCentre": [
+        114.227,
+        824.224,
+        -2526.99
+      ],
+      "sha256": {
+        "U30.blend": "ab6af427d0b5c8e4b56ce53fe97cab7a27e54c9ec3f33bc6ba252ae526448dde",
+        "U30-near.glb": "75436a046cd5c9d6490796e063829071e6e30503a35f667071953616a36d571d",
+        "U30-mid.glb": "e6fdfa55240c0693b23ef069a4dfd8aa7b9c0cb77061a427ac572ee83fd0e80e",
+        "U30-far.glb": "09d6b70083b636b3a4400e7821f0dd06f1e263d7129eecebed8d53490cc9e093",
+        "U30-hull.glb": "218298bd619f16befbb690d5d6b3e15f3d67a4205da7af1d9f0ea4631eda2846"
+      },
+      "sizeBytes": 113069902,
+      "archiveSHA256": "0d861a610282aa2050fa3f8c78becc6068af7848b3a9407b89bd66dd0ed454f1",
+      "previews": [
+        "previews/U30/U30-1.jpg",
+        "previews/U30/U30-2.jpg",
+        "previews/U30/U30-3.jpg"
+      ],
+      "category": "coast"
+    },
+    {
+      "id": "U31",
+      "zh": "高地云雾林",
+      "en": "Cloud Forest",
+      "revision": "U31-v04",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U31-Cloud-Forest.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 129,
+      "triangles": {
+        "near": 789832,
+        "mid": 217084,
+        "far": 22902,
+        "hull": 22902
+      },
+      "blenderBounds": [
+        [
+          -3068.0244140625,
+          -1200.03125,
+          0.555419921875
+        ],
+        [
+          2945.666259765625,
+          4409.826171875,
+          1985.3984375
+        ]
+      ],
+      "blenderCentre": [
+        -61.179,
+        1604.897,
+        992.977
+      ],
+      "gltfCentre": [
+        -61.179,
+        992.977,
+        -1604.897
+      ],
+      "sha256": {
+        "U31.blend": "e4d936e84948d0bf7cf7e6d523f6c8812fe708d8f275c81585622b29fa70d65f",
+        "U31-near.glb": "02d696a0da570d455f25abfffc2196fdd4e2734ecac909feb208d6fd0845e826",
+        "U31-mid.glb": "0049e54aa2f8b28af5b03339bd321f5d077b095c50b01e3da68305fbaa7e565b",
+        "U31-far.glb": "41e5a3195e02b762310b555fa7e75db66bb4d94cc9f3966e887ff6177cef5a61",
+        "U31-hull.glb": "4fb88305ea1f1450aef8d26f0d2bb0133fa8dfcb9b78fb39990d9938cb9cf93b"
+      },
+      "sizeBytes": 73314234,
+      "archiveSHA256": "f734a8521eb4050983ccffe19b607c28e5abc7e3f35730243eed404b36282937",
+      "previews": [
+        "previews/U31/U31-3.jpg",
+        "previews/U31/U31-1.jpg",
+        "previews/U31/U31-2.jpg"
+      ],
+      "category": "flora"
+    },
+    {
+      "id": "U32",
+      "zh": "珍珠海石灰岩岛",
+      "en": "Limestone Islands",
+      "revision": "U32-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U32-Limestone-Islands.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 38,
+      "triangles": {
+        "near": 1049852,
+        "mid": 349936,
+        "far": 92406,
+        "hull": 126854
+      },
+      "blenderBounds": [
+        [
+          -5751.826171875,
+          -5874.6865234375,
+          -462.1824645996094
+        ],
+        [
+          6553.40966796875,
+          6016.8623046875,
+          1745.717529296875
+        ]
+      ],
+      "blenderCentre": [
+        400.792,
+        71.088,
+        641.768
+      ],
+      "gltfCentre": [
+        400.792,
+        641.768,
+        -71.088
+      ],
+      "sha256": {
+        "U32.blend": "a9ee5cbe11465040d5a8280ed754e0307a6703fb73d6691ff7c883544991fff6",
+        "U32-near.glb": "56b806b6feb0eb9489dbaeb9bb1c93b94a1d820e9f3546fdbf2872be1776f14e",
+        "U32-mid.glb": "763153589ade81915fcd40770741fff25b3dd5524f20a7142c9969b300f74dcd",
+        "U32-far.glb": "559a00003fea911cbbfd1cab0a12604882d719c71d2e1b9445362f5120c1fa22",
+        "U32-hull.glb": "2aeae50b293cde02007bafa5cebd6b4157502681c1f54dbd9e0449880ff3b85b"
+      },
+      "sizeBytes": 97415160,
+      "archiveSHA256": "074221aff40a0642554d249a05ce9105c6716edb64f8b382d48d7589cf85e3c8",
+      "previews": [
+        "previews/U32/U32-1.jpg",
+        "previews/U32/U32-2.jpg",
+        "previews/U32/U32-3.jpg"
+      ],
+      "category": "coast"
+    },
+    {
+      "id": "U33",
+      "zh": "珍珠海珊瑚礁",
+      "en": "Coral Reef",
+      "revision": "U33-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U33-Coral-Reef.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 190,
+      "triangles": {
+        "near": 1516166,
+        "mid": 471616,
+        "far": 113130,
+        "hull": 113130
+      },
+      "blenderBounds": [
+        [
+          -5482.7255859375,
+          -5727.703125,
+          -223.55120849609375
+        ],
+        [
+          5616.74951171875,
+          5655.1923828125,
+          1591.6790771484375
+        ]
+      ],
+      "blenderCentre": [
+        67.012,
+        -36.255,
+        684.064
+      ],
+      "gltfCentre": [
+        67.012,
+        684.064,
+        36.255
+      ],
+      "sha256": {
+        "U33.blend": "3c81b0a3834e3dbf6b650e8154c79e722c38f9debc96723a8dbde3683f382ce5",
+        "U33-near.glb": "968e813e4021aecac301b309444484c0334d34af83129627c2f9f68019b073a5",
+        "U33-mid.glb": "15eb70894c295c2200fe8956a654bed0b86ce0bf6e7fd658737dcc8580551d52",
+        "U33-far.glb": "72ecd49fb561724b9d90bd517794a0da2b3ae209cb84a9512c79f586243f15c2",
+        "U33-hull.glb": "0322e5d46145e906011885b8b91a10c68320f417582b73800fa11583651d729d"
+      },
+      "sizeBytes": 130824598,
+      "archiveSHA256": "d252c276c412076f3e9ddad54044b18a7a3ca38c11d0f5ba46bec89207762552",
+      "previews": [
+        "previews/U33/U33-3.jpg",
+        "previews/U33/U33-1.jpg",
+        "previews/U33/U33-2.jpg"
+      ],
+      "category": "flora"
+    },
+    {
+      "id": "U34",
+      "zh": "广寒冠卫星",
+      "en": "Crowned Moon",
+      "revision": "U34-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U34-Crowned-Moon.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 7,
+      "triangles": {
+        "near": 1576800,
+        "mid": 156024,
+        "far": 14160,
+        "hull": 38024
+      },
+      "blenderBounds": [
+        [
+          -102656.4609375,
+          -91164.9609375,
+          -55292.81640625
+        ],
+        [
+          109469.8125,
+          91901.1796875,
+          53804.5859375
+        ]
+      ],
+      "blenderCentre": [
+        3406.676,
+        368.109,
+        -744.115
+      ],
+      "gltfCentre": [
+        3406.676,
+        -744.115,
+        -368.109
+      ],
+      "sha256": {
+        "U34.blend": "c5b09875bb86c1a6f8997c1fbaa5198d195a38734575bd931f274e1bec125059",
+        "U34-near.glb": "6d3bbebcdf3c22a3d9c5482816acc1a4ce2274a80b95fa7f02ab957562f7be4a",
+        "U34-mid.glb": "60070c048f773666ffe27de06008f9600649304afc05532a1ba11ca904d97b5f",
+        "U34-far.glb": "451549e0391ef61a9e34bb3cdaf41c5f5c1ef0dda7dfefc7c5f0c8662752eafd",
+        "U34-hull.glb": "374e11a020050d5124b7da4a4c7a687d4dd80506dfaea719fa7ace0a7e83772e"
+      },
+      "sizeBytes": 67088005,
+      "archiveSHA256": "84886a94b5dececc3a94c7a0e99d6719ec1f2d74a60ab1fd224e88b286506582",
+      "previews": [
+        "previews/U34/U34-1.jpg",
+        "previews/U34/U34-2.jpg",
+        "previews/U34/U34-3.jpg"
+      ],
+      "category": "rings"
+    },
+    {
+      "id": "U35",
+      "zh": "双瓣彗核",
+      "en": "Bilobed Comet",
+      "revision": "U35-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U35-Bilobed-Comet.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 7,
+      "triangles": {
+        "near": 1052528,
+        "mid": 114920,
+        "far": 13224,
+        "hull": 38024
+      },
+      "blenderBounds": [
+        [
+          -118924.4765625,
+          -61983.515625,
+          -80419.375
+        ],
+        [
+          119571.9921875,
+          47043.84375,
+          58373.13671875
+        ]
+      ],
+      "blenderCentre": [
+        323.758,
+        -7469.836,
+        -11023.119
+      ],
+      "gltfCentre": [
+        323.758,
+        -11023.119,
+        7469.836
+      ],
+      "sha256": {
+        "U35.blend": "3cee5597ce92db1339c1fc955118d94e0272a06988ff3a48a00b57bea7ff3c4d",
+        "U35-near.glb": "39c937e8b08296d2f7a0c624a02ad1e49e1cc045573f14bc6395f644cf35693a",
+        "U35-mid.glb": "5a3f399f8d6ab35b046c472fca9120882e9be0e767f1d4b02e041bd1aa69cfa7",
+        "U35-far.glb": "fde514e547aafa6ff4a29dac6bc747c05045c072933510bc9bbd4a7e70ee53f6",
+        "U35-hull.glb": "5be9a035c2e31d059aca62dce726a011ffb595b6e211daf852f6c0689bc0a067"
+      },
+      "sizeBytes": 44975040,
+      "archiveSHA256": "ac0bd785e196e4cb4bafe170e721ef7a3b4bfdf82fc5f283a12395e1a00c7bd3",
+      "previews": [
+        "previews/U35/U35-1.jpg",
+        "previews/U35/U35-2.jpg",
+        "previews/U35/U35-3.jpg"
+      ],
+      "category": "rings"
+    },
+    {
+      "id": "U36",
+      "zh": "天梁冰拱",
+      "en": "Orbital Ice Arch",
+      "revision": "U36-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U36-Orbital-Ice-Arch.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 7,
+      "triangles": {
+        "near": 805656,
+        "mid": 59652,
+        "far": 13792,
+        "hull": 27976
+      },
+      "blenderBounds": [
+        [
+          -257929.875,
+          -85943.8828125,
+          -78896.0078125
+        ],
+        [
+          220272.21875,
+          100437.6875,
+          220556.78125
+        ]
+      ],
+      "blenderCentre": [
+        -18828.828,
+        7246.902,
+        70830.387
+      ],
+      "gltfCentre": [
+        -18828.828,
+        70830.387,
+        -7246.902
+      ],
+      "sha256": {
+        "U36.blend": "5f4e5fc3744fb66482f8068fe4e17ec96eb73a3d78e34e2b43cc2cd383e66427",
+        "U36-near.glb": "062cecad3975091509184d711b1a2d59a6a3b30f704a32fa8fa7ccc990edc50b",
+        "U36-mid.glb": "f95ea68f57eea64a1d4c2dd2bed12b54d8711d36c5888c344bfecc030fe2b6c9",
+        "U36-far.glb": "4a13957fb4fb5c72e48baca6af4c7bc514ea0848a2858d9bfee3d4f6539052e2",
+        "U36-hull.glb": "7c71f4e883b254bad0e1366710d8af7eed22e3fa4cc3f5f49c17f721b5442e03"
+      },
+      "sizeBytes": 37910820,
+      "archiveSHA256": "1028154c28823c86ec02be0b7339d9680e642be1f4d0ec211b0805f92f0980ff",
+      "previews": [
+        "previews/U36/U36-1.jpg",
+        "previews/U36/U36-2.jpg",
+        "previews/U36/U36-3.jpg"
+      ],
+      "category": "rings"
+    },
+    {
+      "id": "U37",
+      "zh": "黄铁涌峰",
+      "en": "Impact Basin",
+      "revision": "U37-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U37-Impact-Basin.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 7,
+      "triangles": {
+        "near": 1324568,
+        "mid": 131768,
+        "far": 12320,
+        "hull": 30624
+      },
+      "blenderBounds": [
+        [
+          -117850.765625,
+          -132516.78125,
+          -111604.8359375
+        ],
+        [
+          108172.28125,
+          134644.90625,
+          118985.7109375
+        ]
+      ],
+      "blenderCentre": [
+        -4839.242,
+        1064.062,
+        3690.438
+      ],
+      "gltfCentre": [
+        -4839.242,
+        3690.438,
+        -1064.062
+      ],
+      "sha256": {
+        "U37.blend": "c3da128b51e333bf125738d54cb0a7ade07748f0a10a945a3f8765b82689212d",
+        "U37-near.glb": "700419351891ca04719d39547731335e1333e807b463d56ed6c31cade84846c4",
+        "U37-mid.glb": "892ba069b8bd48b0b2c78dd519994856b65afcae3c0c0f31ce3dc4e42fe78241",
+        "U37-far.glb": "b96e943480e82deb48d8cdc41ff7a4dfd5aa9a1a2e78b3d4715cacf7302875c4",
+        "U37-hull.glb": "b1f9025b9eac9ff227c0bae41523775cc3516bc5418a1764016b31cf6090d632"
+      },
+      "sizeBytes": 55257884,
+      "archiveSHA256": "83d8c7cf86e464fbef77b37322b268e334c9d8bbe9826b383e8862412bf5cfc5",
+      "previews": [
+        "previews/U37/U37-1.jpg",
+        "previews/U37/U37-2.jpg",
+        "previews/U37/U37-3.jpg"
+      ],
+      "category": "rings"
+    },
+    {
+      "id": "U38",
+      "zh": "错陡峰",
+      "en": "Foliated Spire",
+      "revision": "U38-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U38-Foliated-Spire.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 7,
+      "triangles": {
+        "near": 584792,
+        "mid": 39592,
+        "far": 10684,
+        "hull": 17756
+      },
+      "blenderBounds": [
+        [
+          -153228.96875,
+          -110589.3828125,
+          -237858.078125
+        ],
+        [
+          152424.921875,
+          74708.1484375,
+          176786.96875
+        ]
+      ],
+      "blenderCentre": [
+        -402.023,
+        -17940.617,
+        -30535.555
+      ],
+      "gltfCentre": [
+        -402.023,
+        -30535.555,
+        17940.617
+      ],
+      "sha256": {
+        "U38.blend": "e524d3bbec9593e481e4fce7716ed9b2293b5819631a870c1555a6642bf26bfc",
+        "U38-near.glb": "618499ee1f62c2ad3364f338448cfcacfd2954306a07eb2d2c73d0b240ffaa8b",
+        "U38-mid.glb": "9755dcaad9522e3370d0fe106b94bf909b83217af99d21a03de090742583eb9a",
+        "U38-far.glb": "7a809d762d4eadb643535fed55e2a2e11db46fbcfa08640e3269e73b52e618e2",
+        "U38-hull.glb": "996306780f3ea35ebd3bc839ecb31c5a40bdf30886bb17d226eaddf13a41a37f"
+      },
+      "sizeBytes": 27258973,
+      "archiveSHA256": "f906696e1f9a9dab77f8d2a581b7d832c4a4bf69a9070e7a423f8cfac8042039",
+      "previews": [
+        "previews/U38/U38-1.jpg",
+        "previews/U38/U38-2.jpg",
+        "previews/U38/U38-3.jpg"
+      ],
+      "category": "rings"
+    },
+    {
+      "id": "U39",
+      "zh": "星环碎星图集",
+      "en": "Ring Swarm",
+      "revision": "U39-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U39-Ring-Swarm.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 25,
+      "triangles": {
+        "near": 910532,
+        "mid": 130568,
+        "far": 17576,
+        "hull": 56716
+      },
+      "blenderBounds": [
+        [
+          -616.5145874023438,
+          -86.63750457763672,
+          -580.1953735351562
+        ],
+        [
+          616.3218383789062,
+          86.63333129882812,
+          578.2861938476562
+        ]
+      ],
+      "blenderCentre": [
+        -0.096,
+        -0.002,
+        -0.955
+      ],
+      "gltfCentre": [
+        -0.096,
+        -0.955,
+        0.002
+      ],
+      "sha256": {
+        "U39.blend": "d687a2334a309e59db4d9e1f4bd5bc0d6bf9835fcd315fabad5fe072e4232104",
+        "U39-near.glb": "be5423a3e2f5293a533dcfb7e9063e39d2410dccac15573fd8e3d48d85a386d1",
+        "U39-mid.glb": "ef558f8cf1011cc9b425b9f68e38dd43e1eda0c18b9a89178420dd72c4584960",
+        "U39-far.glb": "2f74af317aad3a23fc22745fee4e078df5a645d519a5197a75b596656b69fd76",
+        "U39-hull.glb": "4397b29c89232482d25a698c36d23d60ca516f7ad4c7a1242ca602b49532f1cb"
+      },
+      "sizeBytes": 41595809,
+      "archiveSHA256": "9cede7cc2633cfe503e1fbb47e14de42db8d918a8b3f55b9bad11d307a1e78da",
+      "previews": [
+        "previews/U39/U39-1.jpg",
+        "previews/U39/U39-2.jpg",
+        "previews/U39/U39-3.jpg"
+      ],
+      "category": "rings"
+    },
+    {
+      "id": "U40",
+      "zh": "近地岩块图集",
+      "en": "Ejecta",
+      "revision": "U40-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U40-Ejecta.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 25,
+      "triangles": {
+        "near": 318352,
+        "mid": 68436,
+        "far": 14788,
+        "hull": 48268
+      },
+      "blenderBounds": [
+        [
+          -585.4075927734375,
+          -93.8148422241211,
+          -544.2296142578125
+        ],
+        [
+          573.4827270507812,
+          84.83905792236328,
+          571.6571044921875
+        ]
+      ],
+      "blenderCentre": [
+        -5.962,
+        -4.488,
+        13.714
+      ],
+      "gltfCentre": [
+        -5.962,
+        13.714,
+        4.488
+      ],
+      "sha256": {
+        "U40.blend": "c72a9aa184bd2c9a5903c151c69bb38bd0f34938e4db5f978e152dd9eb3273ce",
+        "U40-near.glb": "463d79a62a3f24d71da913c5c68a1e8b5ef1ffca447910fb84527219c4050903",
+        "U40-mid.glb": "1ff7960bb08e1df4593fe5cab206e289ea90525b761377720e801c5d519d9ff4",
+        "U40-far.glb": "13ef0cc1fe5a168b637fc76ed70dce04666a8ce0393a6c414524905ab56774a7",
+        "U40-hull.glb": "dec20bdbdb5c6756b00fc1101a889cbfce05547114aed3aef43e2c8cce882124"
+      },
+      "sizeBytes": 15038339,
+      "archiveSHA256": "fdd8e77854b8191d6fc644b67d815c6815ac485631d39522a6f049f3686689a6",
+      "previews": [
+        "previews/U40/U40-1.jpg",
+        "previews/U40/U40-2.jpg",
+        "previews/U40/U40-3.jpg"
+      ],
+      "category": "rings"
+    },
+    {
+      "id": "U41",
+      "zh": "云城浮空艇",
+      "en": "Cloudship",
+      "revision": "U41-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U41-Cloudship.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 315,
+      "triangles": {
+        "near": 622868,
+        "mid": 224244,
+        "far": 40256,
+        "hull": 40256
+      },
+      "blenderBounds": [
+        [
+          -2296.7041015625,
+          -2815.999755859375,
+          27.814559936523438
+        ],
+        [
+          2296.7041015625,
+          2778.5,
+          1457.3638916015625
+        ]
+      ],
+      "blenderCentre": [
+        0.0,
+        -18.75,
+        742.589
+      ],
+      "gltfCentre": [
+        0.0,
+        742.589,
+        18.75
+      ],
+      "sha256": {
+        "U41.blend": "fab681dffceceb5b81b5e6949cc46fefc3769d64f21d23a57b0571d174d77166",
+        "U41-near.glb": "ee1cb6162bbd3c5a119517748e6441b0b49be67f0a5270c8c8ccb702b852493c",
+        "U41-mid.glb": "d3c555d05039c9bafe398b01f8685e8a7c727a30fbbfa8c7af599d9d6c04486e",
+        "U41-far.glb": "fb2acc753c135dbe767f2322f4875538593bcf79fd268241e582981dbcfeef9a",
+        "U41-hull.glb": "efab476d7b9ab827f7c7ade393bbddc729164cdfd86e09d339a5df89c4e65c36"
+      },
+      "sizeBytes": 31100646,
+      "archiveSHA256": "7078bda32695152e62acf246e9cee962c7490e34f81ffc5788615304ac8ec726",
+      "previews": [
+        "previews/U41/U41-1.jpg",
+        "previews/U41/U41-2.jpg",
+        "previews/U41/U41-3.jpg"
+      ],
+      "category": "clouds"
+    },
+    {
+      "id": "U42",
+      "zh": "云城下层甲板",
+      "en": "Lower Deck",
+      "revision": "U42-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U42-Lower-Deck.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 379,
+      "triangles": {
+        "near": 251096,
+        "mid": 94852,
+        "far": 18792,
+        "hull": 18792
+      },
+      "blenderBounds": [
+        [
+          -790.0,
+          -1815.0,
+          -844.973876953125
+        ],
+        [
+          738.5999755859375,
+          1841.5,
+          262.295166015625
+        ]
+      ],
+      "blenderCentre": [
+        -25.7,
+        13.25,
+        -291.339
+      ],
+      "gltfCentre": [
+        -25.7,
+        -291.339,
+        -13.25
+      ],
+      "sha256": {
+        "U42.blend": "d95e43c1bdcb8324cd5206baff6e73cb5edba23ab808a71cc29aa29f08ee5a29",
+        "U42-near.glb": "9465c304d3eff060f58bfeaca7ed365840adb74d25f095b457cb34439b63ce90",
+        "U42-mid.glb": "cb38a7671ea914265ee539cbddf209eda4b7aacd913a5938a702e5622342bfbf",
+        "U42-far.glb": "dc10c05880c1f64b0ade9965df68952512beedb3233efdee67a2caf92337f401",
+        "U42-hull.glb": "4c2a59af1cdcb7e47ac8427031fbb9d14323b403eed38c6cca8a98bec6f077b9"
+      },
+      "sizeBytes": 10517018,
+      "archiveSHA256": "f531b3f1f3090518f84b5ae26a17fdacf8d9a92b306ee59b6cf1833decc655a9",
+      "previews": [
+        "previews/U42/U42-1.jpg",
+        "previews/U42/U42-2.jpg",
+        "previews/U42/U42-3.jpg"
+      ],
+      "category": "clouds"
+    },
+    {
+      "id": "U43",
+      "zh": "集雨港",
+      "en": "Rain Port",
+      "revision": "U43-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U43-Rain-Port.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 448,
+      "triangles": {
+        "near": 750014,
+        "mid": 265068,
+        "far": 55216,
+        "hull": 55216
+      },
+      "blenderBounds": [
+        [
+          -5117.103515625,
+          -1274.6224365234375,
+          -2935.800048828125
+        ],
+        [
+          -769.5,
+          1371.5377197265625,
+          158.09107971191406
+        ]
+      ],
+      "blenderCentre": [
+        -2943.302,
+        48.458,
+        -1388.854
+      ],
+      "gltfCentre": [
+        -2943.302,
+        -1388.854,
+        -48.458
+      ],
+      "sha256": {
+        "U43.blend": "8c9a2e63a8cbae278c7ed214653892419fed2dcaa5795abd1984d6f438cbe780",
+        "U43-near.glb": "515a69ee9c463c09f24a142d80470863e5f869d88a1cda4db57b586787f06ceb",
+        "U43-mid.glb": "bcc1e86a501b165647eace1f00d0c9b8a175c542a51912b78d2acba89cfcd927",
+        "U43-far.glb": "61e9a2365d42d01beab1984b9795c4a453b484f3b115354e1e84b8784ea3a215",
+        "U43-hull.glb": "28281e42d939248eec0764b213c7ff377ad0d73b872a158a3df03d92349c72d3"
+      },
+      "sizeBytes": 36137071,
+      "archiveSHA256": "49f853a346e9194eb19f80981632e7221176ce9d6ffa3c0b3c6066ebabcc3300",
+      "previews": [
+        "previews/U43/U43-1.jpg",
+        "previews/U43/U43-2.jpg",
+        "previews/U43/U43-3.jpg"
+      ],
+      "category": "clouds"
+    },
+    {
+      "id": "U44",
+      "zh": "云间渡船",
+      "en": "Cloud Ferry",
+      "revision": "U44-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U44-Cloud-Ferry.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 116,
+      "triangles": {
+        "near": 98606,
+        "mid": 47288,
+        "far": 13612,
+        "hull": 13612
+      },
+      "blenderBounds": [
+        [
+          -61.04379653930664,
+          -65.08970642089844,
+          -18.0
+        ],
+        [
+          61.09000015258789,
+          61.29999923706055,
+          31.93692970275879
+        ]
+      ],
+      "blenderCentre": [
+        0.023,
+        -1.895,
+        6.968
+      ],
+      "gltfCentre": [
+        0.023,
+        6.968,
+        1.895
+      ],
+      "sha256": {
+        "U44.blend": "1726f438a4604d6302bacbf0ddee1abb42482be5c36ab8147d5b79042393f379",
+        "U44-near.glb": "fd68554799051f2ee0fd5d082d150f62d427c916ff1ab939c6c3544061a4c916",
+        "U44-mid.glb": "b94940a98da189ead57aef5695d4a0b895d37cf3aac8cdcdbb384746955f8ef7",
+        "U44-far.glb": "5d9ade5b77631a6952fa0d9828feb4f5acd2056c0abf46009188c101697c0cd8",
+        "U44-hull.glb": "d4201e3ecd3a38c84339efc1e0aa9f0ae28f9664b92eee825347c183df96783b"
+      },
+      "sizeBytes": 5003218,
+      "archiveSHA256": "9ef2d666cd81ce3f98a6e79aa7a15f01132bb239a0c6311756475808e131696d",
+      "previews": [
+        "previews/U44/U44-1.jpg",
+        "previews/U44/U44-2.jpg",
+        "previews/U44/U44-3.jpg"
+      ],
+      "category": "clouds"
+    },
+    {
+      "id": "U45",
+      "zh": "天窗缆车",
+      "en": "Sky Carriage",
+      "revision": "U45-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U45-Sky-Carriage.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 57,
+      "triangles": {
+        "near": 26776,
+        "mid": 15838,
+        "far": 6172,
+        "hull": 6172
+      },
+      "blenderBounds": [
+        [
+          -35.59000015258789,
+          -54.29956817626953,
+          -16.85500144958496
+        ],
+        [
+          35.59000015258789,
+          54.29956817626953,
+          22.516279220581055
+        ]
+      ],
+      "blenderCentre": [
+        0.0,
+        0.0,
+        2.831
+      ],
+      "gltfCentre": [
+        0.0,
+        2.831,
+        -0.0
+      ],
+      "sha256": {
+        "U45.blend": "935df75cc389502a1811b612e26f0779a191ce4a9f3c691aa5aa2cf6c8971208",
+        "U45-near.glb": "a1c81b654466358289b6902ce10df923107c051bd1783fa33f553a8093cbfb55",
+        "U45-mid.glb": "99e40cc3ab78a9b0738d5d994a6e473dda33ccdf475ae13957b964ee5a807d36",
+        "U45-far.glb": "6c4b13f70241178d95e387daa1f7fa4a5d277df02846113744267daff23a0f54",
+        "U45-hull.glb": "01bc569d732ba957ec0e34e28175b055e158e0f3af1e11b1e128c2ab17fd7b1a"
+      },
+      "sizeBytes": 1395812,
+      "archiveSHA256": "671f4e8904a83a1cc73b959b55d414d0ba420ada559fdd051fe7dae2ff269693",
+      "previews": [
+        "previews/U45/U45-1.jpg",
+        "previews/U45/U45-2.jpg",
+        "previews/U45/U45-3.jpg"
+      ],
+      "category": "clouds"
+    },
+    {
+      "id": "U46",
+      "zh": "雷电研究站",
+      "en": "Lightning Station",
+      "revision": "U46-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U46-Lightning-Station.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 477,
+      "triangles": {
+        "near": 761162,
+        "mid": 347692,
+        "far": 84436,
+        "hull": 84436
+      },
+      "blenderBounds": [
+        [
+          -2518.388916015625,
+          -1350.636962890625,
+          -3009.75
+        ],
+        [
+          2181.89111328125,
+          1943.26708984375,
+          2888.18408203125
+        ]
+      ],
+      "blenderCentre": [
+        -168.249,
+        296.315,
+        -60.783
+      ],
+      "gltfCentre": [
+        -168.249,
+        -60.783,
+        -296.315
+      ],
+      "sha256": {
+        "U46.blend": "0e5df7bef410687675a8570d40024e73c63b11cfdb17fe1a5ed10afdc99c0594",
+        "U46-near.glb": "19e0b7a8f1751656aeb679cab3d82bba4b0ea02f58309e361bf70d7411f07a06",
+        "U46-mid.glb": "641ad021dc827d2ad2ad110ab259b46f1a700ba5faeadb63b7be8c0190d67929",
+        "U46-far.glb": "58492647c90a726333cf947922b27707c17800bec7992ae32013e1402cc034a9",
+        "U46-hull.glb": "1d611ace90974e03bc62d2cbb940bf41d7e2c96ec9e4f371564e214d22746e82"
+      },
+      "sizeBytes": 45013137,
+      "archiveSHA256": "96ebcddd6f06bbd46c66b99d129acfddb9be75e0efd88c8559f0fbc4bdc9359e",
+      "previews": [
+        "previews/U46/U46-1.jpg",
+        "previews/U46/U46-2.jpg",
+        "previews/U46/U46-3.jpg"
+      ],
+      "category": "clouds"
+    },
+    {
+      "id": "U47",
+      "zh": "银涡云鳐",
+      "en": "Sky Ray",
+      "revision": "U47-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U47-Sky-Ray.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 243,
+      "triangles": {
+        "near": 738230,
+        "mid": 347700,
+        "far": 76742,
+        "hull": 76742
+      },
+      "blenderBounds": [
+        [
+          -1287.4820556640625,
+          -1780.0621337890625,
+          -168.82362365722656
+        ],
+        [
+          1287.4989013671875,
+          625.8148193359375,
+          269.60107421875
+        ]
+      ],
+      "blenderCentre": [
+        0.008,
+        -577.124,
+        50.389
+      ],
+      "gltfCentre": [
+        0.008,
+        50.389,
+        577.124
+      ],
+      "sha256": {
+        "U47.blend": "f61dda9e9df7188e753c0eb841de3033e51857fcc53ff57834904db644926595",
+        "U47-near.glb": "bea691c57c6e9fce566c2c27f3be6df93fff2cf57ba7bf63059bfcb08bc1bcc0",
+        "U47-mid.glb": "58a939aedbd7883113cba86f9e9f611e096a2727a039e1d4fdd4c276270bd04f",
+        "U47-far.glb": "1917acd8f860061e01973a407cebcc3c22a33a8fddabd3bf19db1f79a1c84422",
+        "U47-hull.glb": "ae329d427f1a0952c03857488eab074c6722d011ccfe02f792b742d66c302a55"
+      },
+      "sizeBytes": 39581732,
+      "archiveSHA256": "f2b6988ecccb803b0e8f522dbffaa013e45f274bc70c5c27c40bef0fdaa07780",
+      "previews": [
+        "previews/U47/U47-2.jpg",
+        "previews/U47/U47-1.jpg",
+        "previews/U47/U47-3.jpg"
+      ],
+      "category": "life"
+    },
+    {
+      "id": "U48",
+      "zh": "悬花群落",
+      "en": "Floating Bloom",
+      "revision": "U48-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U48-Floating-Bloom.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 606,
+      "triangles": {
+        "near": 1325432,
+        "mid": 789352,
+        "far": 127774,
+        "hull": 127774
+      },
+      "blenderBounds": [
+        [
+          -2040.9827880859375,
+          -1864.82421875,
+          -4254.18115234375
+        ],
+        [
+          2158.291259765625,
+          1607.7735595703125,
+          1582.0943603515625
+        ]
+      ],
+      "blenderCentre": [
+        58.654,
+        -128.525,
+        -1336.043
+      ],
+      "gltfCentre": [
+        58.654,
+        -1336.043,
+        128.525
+      ],
+      "sha256": {
+        "U48.blend": "26dbca364eb78e80836865b0c0286a54cd67d063efea7cd6eedbef5417e897af",
+        "U48-near.glb": "fb24b35eb0040799189004991736a962431a4c408a436bf1ffb660d831f5fd64",
+        "U48-mid.glb": "eef74f4bffd9ad567d882a25535739aaeb0decb1f6fd4eebf85072c4d760d628",
+        "U48-far.glb": "0eedf4319ddb2396d10b6ef046fd7cac2edbce94d06ba7d624e861aad0139b56",
+        "U48-hull.glb": "dd8c1c8a9e0f63d65c295104e3ba9c1a4b1aed7bf13e9a81b9cdbf5ff87d861e"
+      },
+      "sizeBytes": 72374546,
+      "archiveSHA256": "d3046ffbfb870229c153f70e51f7742e2db423fcdff3b659a24aac015ee565df",
+      "previews": [
+        "previews/U48/U48-1.jpg",
+        "previews/U48/U48-2.jpg",
+        "previews/U48/U48-3.jpg"
+      ],
+      "category": "life"
+    },
+    {
+      "id": "U49",
+      "zh": "风暴生物图集",
+      "en": "Storm Fauna",
+      "revision": "U49-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U49-Storm-Fauna.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 112,
+      "triangles": {
+        "near": 227710,
+        "mid": 136580,
+        "far": 41464,
+        "hull": 41464
+      },
+      "blenderBounds": [
+        [
+          -154.67703247070312,
+          -118.41561889648438,
+          -24.674314498901367
+        ],
+        [
+          149.44140625,
+          109.64046478271484,
+          14.9219970703125
+        ]
+      ],
+      "blenderCentre": [
+        -2.618,
+        -4.388,
+        -4.876
+      ],
+      "gltfCentre": [
+        -2.618,
+        -4.876,
+        4.388
+      ],
+      "sha256": {
+        "U49.blend": "d3c8e5d63aad35ec9a5aecf588c8c0b34fb33b1ad9a8e5976a1f68b34b0d1adc",
+        "U49-near.glb": "813f18d4a0afcd73b7990d4cb3613e63a679a77a0e500eb63b490524790e4c9b",
+        "U49-mid.glb": "29d8f824255a48002491d7102648cf45896a3849d4eddd610d238297c204f7f4",
+        "U49-far.glb": "a4b83d9ccdec2d0daf68c178b4657a18f880f0a6a417db8c70b86f198ea81913",
+        "U49-hull.glb": "63bc88e8ad8703d895d005fa43e6d33797716fb8a68bc300b61ef35b1ccd9ef6"
+      },
+      "sizeBytes": 11778617,
+      "archiveSHA256": "c77498130e775eb854791f268549469cf85a71cbb2c3e476c62a04ca52fbce45",
+      "previews": [
+        "previews/U49/U49-2.jpg",
+        "previews/U49/U49-1.jpg",
+        "previews/U49/U49-3.jpg"
+      ],
+      "category": "life"
+    },
+    {
+      "id": "U50",
+      "zh": "极地干涉仪基座",
+      "en": "Polar Cradle",
+      "revision": "U50-v04",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U50-Polar-Cradle.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 346,
+      "triangles": {
+        "near": 727002,
+        "mid": 285376,
+        "far": 90976,
+        "hull": 90976
+      },
+      "blenderBounds": [
+        [
+          -3237.37255859375,
+          -3360.0,
+          -2514.5
+        ],
+        [
+          3292.994384765625,
+          2379.0,
+          2356.6591796875
+        ]
+      ],
+      "blenderCentre": [
+        27.811,
+        -490.5,
+        -78.92
+      ],
+      "gltfCentre": [
+        27.811,
+        -78.92,
+        490.5
+      ],
+      "sha256": {
+        "U50.blend": "c2c2ba7db8e8e0a7f2716ecf8d4deb05a8b8f2e453e93b93dca8f3fb790374eb",
+        "U50-near.glb": "46646aa7e05ae20ac6e08c4f60c84e8185d31a3bd5ee78f184bd2f3901eef186",
+        "U50-mid.glb": "f3f83c007a17bdae8996037349f4a28b1ad5e09714ca4051d9873dd8a79fb7b6",
+        "U50-far.glb": "83d6023a59d78ce617b5003e3a226a185c2daec8eadf0ba5fb238a17a07082e1",
+        "U50-hull.glb": "b033e40d3230525db7cfe158271fcd5faae225f0d9504441b16f17da28905a53"
+      },
+      "sizeBytes": 32156892,
+      "archiveSHA256": "a8c9ada31c17feb994ac9f5fb0a05828a03ba73563cb0569b33e5540b8f82d7d",
+      "previews": [
+        "previews/U50/U50-2.jpg",
+        "previews/U50/U50-1.jpg",
+        "previews/U50/U50-3.jpg"
+      ],
+      "category": "instruments"
+    },
+    {
+      "id": "U51",
+      "zh": "分段镜望远镜",
+      "en": "Segmented Telescope",
+      "revision": "U51-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U51-Segmented-Telescope.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 2347,
+      "triangles": {
+        "near": 418686,
+        "mid": 199728,
+        "far": 82576,
+        "hull": 82576
+      },
+      "blenderBounds": [
+        [
+          -1626.0,
+          -1191.0791015625,
+          -481.47967529296875
+        ],
+        [
+          1626.0,
+          1191.0894775390625,
+          862.7349243164062
+        ]
+      ],
+      "blenderCentre": [
+        0.0,
+        0.005,
+        190.628
+      ],
+      "gltfCentre": [
+        0.0,
+        190.628,
+        -0.005
+      ],
+      "sha256": {
+        "U51.blend": "5f2fc2d43661187e931304d63c5247c4ebd7ad5b8f5834098cf661aabc668e02",
+        "U51-near.glb": "c9ec2be86b3186831f965f9ab75b8ba65e17ec57fa452d180705edbb5def79fb",
+        "U51-mid.glb": "223ce55ac4a32200ef6805a258fd4add1ad5d73a5fb880a2cd7fa2cb56522d29",
+        "U51-far.glb": "a39491c3682e0f9906d362e7c19af4244835a5290958af3d279c2b3c15011a05",
+        "U51-hull.glb": "37c2ecd60398a505c155fba363175606b4071b8de3f69172e5ae29e463252e0d"
+      },
+      "sizeBytes": 21176623,
+      "archiveSHA256": "e60500fc0ebce49db3fadeb3182fcf45c54e091c8b437ebf0879e32e60ec5859",
+      "previews": [
+        "previews/U51/U51-2.jpg",
+        "previews/U51/U51-1.jpg",
+        "previews/U51/U51-3.jpg"
+      ],
+      "category": "instruments"
+    },
+    {
+      "id": "U52",
+      "zh": "风礁",
+      "en": "Wind Reef",
+      "revision": "U52-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U52-Wind-Reef.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 2190,
+      "triangles": {
+        "near": 2323780,
+        "mid": 1214954,
+        "far": 285612,
+        "hull": 285612
+      },
+      "blenderBounds": [
+        [
+          -3799.7587890625,
+          -6050.91845703125,
+          -4720.60693359375
+        ],
+        [
+          4704.11279296875,
+          7650.6337890625,
+          4157.87353515625
+        ]
+      ],
+      "blenderCentre": [
+        452.177,
+        799.858,
+        -281.367
+      ],
+      "gltfCentre": [
+        452.177,
+        -281.367,
+        -799.858
+      ],
+      "sha256": {
+        "U52.blend": "a840ce82ad7e01ebf46d7319d5038474516f313c668ec549c51ac0b8e3b0d033",
+        "U52-near.glb": "8aa7dda4dc8f837d4a41019daa94f7a4219f4acc69bb2286164eb44b731d00d8",
+        "U52-mid.glb": "9798dafb9d5a1fb39b47266694b01e98bf714611152c97a49ef717b1d71afe99",
+        "U52-far.glb": "4ffcbf0bd8a015df384be695df9598116bd147d2d9b3b0ddf1e51c8c6ca9e7d0",
+        "U52-hull.glb": "143adb74e8ce64902eae73945f9cebeabffc978dea82fdc75ccce988e36ff17a"
+      },
+      "sizeBytes": 111367882,
+      "archiveSHA256": "915d8cb632f6fb0404d4e3fde33303f8e1b7e3d7025fb961d192ac8f62697a4d",
+      "previews": [
+        "previews/U52/U52-1.jpg",
+        "previews/U52/U52-2.jpg",
+        "previews/U52/U52-3.jpg"
+      ],
+      "category": "life"
+    },
+    {
+      "id": "U53",
+      "zh": "采冰拖网",
+      "en": "Ice Trawl",
+      "revision": "U53-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U53-Ice-Trawl.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 295,
+      "triangles": {
+        "near": 558142,
+        "mid": 252288,
+        "far": 102324,
+        "hull": 102324
+      },
+      "blenderBounds": [
+        [
+          -3657.18359375,
+          -4090.219970703125,
+          -1759.5
+        ],
+        [
+          4272.67724609375,
+          4090.3125,
+          2631.415771484375
+        ]
+      ],
+      "blenderCentre": [
+        307.747,
+        0.046,
+        435.958
+      ],
+      "gltfCentre": [
+        307.747,
+        435.958,
+        -0.046
+      ],
+      "sha256": {
+        "U53.blend": "cb8a564c82c20873c44819ec6773e097ff9de10a351aae3b26b7d208356bf6e2",
+        "U53-near.glb": "0e2565eeaed326e9eb8df725b5ce41a860f0c2cee5cdc7e8a49166bef21ee863",
+        "U53-mid.glb": "5d725957aeb12ba9a3e6620a51790650e1cac141c96819e1ad88fdb8ed267995",
+        "U53-far.glb": "bd2e0bd0138857ec0cc73352213a8e081e607f000ba9376d2a2978711da16ca0",
+        "U53-hull.glb": "37874a23973eac8295593c653e342618235ac015a8b2ed47bb5b9cd2751ce9af"
+      },
+      "sizeBytes": 28293200,
+      "archiveSHA256": "3ea3d59573fc1d68f6b976187582a0a3b497f488fdf8c54ed030a0aa690e926c",
+      "previews": [
+        "previews/U53/U53-1.jpg",
+        "previews/U53/U53-2.jpg",
+        "previews/U53/U53-3.jpg"
+      ],
+      "category": "instruments"
+    },
+    {
+      "id": "U54",
+      "zh": "采冰缆索",
+      "en": "Trawl Cables",
+      "revision": "U54-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U54-Trawl-Cables.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 1425,
+      "triangles": {
+        "near": 756970,
+        "mid": 394436,
+        "far": 162016,
+        "hull": 162016
+      },
+      "blenderBounds": [
+        [
+          -2519.5078125,
+          -1363.0,
+          679.68603515625
+        ],
+        [
+          868.0,
+          1363.0,
+          32974.9921875
+        ]
+      ],
+      "blenderCentre": [
+        -825.754,
+        0.0,
+        16827.339
+      ],
+      "gltfCentre": [
+        -825.754,
+        16827.339,
+        -0.0
+      ],
+      "sha256": {
+        "U54.blend": "4cc4c39b2fc0c46ab24482ed7a7bc907db77a1afc2ee3ed1a6a60b6387f839f3",
+        "U54-near.glb": "0de8991dad93e335692700915f28acd335e8d6cf331d4b517b6fdb1ac77e45cb",
+        "U54-mid.glb": "da4edf4a1b39e67998a9be383692445d30d22fef0367c49521f160588d5164d1",
+        "U54-far.glb": "d870e59ff5805eb4b179d8343f3045688f606ef344905ec0e1dc44d01632efa8",
+        "U54-hull.glb": "965f7ba6e042a629e5dceb30d65f3f3e6f6763f466ad90a0d081351c6ba6e4dd"
+      },
+      "sizeBytes": 36466059,
+      "archiveSHA256": "ca45659e6b2f279fbb572ad89380802ccb9f892dcc07471cfc9df39960abdae0",
+      "previews": [
+        "previews/U54/U54-2.jpg",
+        "previews/U54/U54-1.jpg",
+        "previews/U54/U54-3.jpg"
+      ],
+      "category": "instruments"
+    },
+    {
+      "id": "U55",
+      "zh": "爬索机",
+      "en": "Cable Climber",
+      "revision": "U55-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U55-Cable-Climber.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 271,
+      "triangles": {
+        "near": 111916,
+        "mid": 74404,
+        "far": 37248,
+        "hull": 37248
+      },
+      "blenderBounds": [
+        [
+          -302.0,
+          -233.82330322265625,
+          -560.5
+        ],
+        [
+          323.0,
+          233.82330322265625,
+          560.5
+        ]
+      ],
+      "blenderCentre": [
+        10.5,
+        0.0,
+        0.0
+      ],
+      "gltfCentre": [
+        10.5,
+        0.0,
+        -0.0
+      ],
+      "sha256": {
+        "U55.blend": "b80a1e378d7a0c6e097cceef7f19a73163e95484c804a38ab8be5ecd395c0e99",
+        "U55-near.glb": "f48e6dbbd942eb13181ec3cd8a0ff6c21c27422926b0c5d3eb871ad55c759e70",
+        "U55-mid.glb": "d56e75153dd4fd48bb530db4ed016edaf4395994fba67aa72c5e495d5092649b",
+        "U55-far.glb": "ff346f1da77274c6183b2285dbb93ea15ee4995b6cbc4fd3836035c9b26dc981",
+        "U55-hull.glb": "6a0f2627e552165491e926223ae8f0dc62792e164ae1f674aecfdf08967f7b9c"
+      },
+      "sizeBytes": 4679445,
+      "archiveSHA256": "9cda3c853438676f5397d0eca10cc8127adea2d6593a701ad85178951ddadf69",
+      "previews": [
+        "previews/U55/U55-1.jpg",
+        "previews/U55/U55-2.jpg",
+        "previews/U55/U55-3.jpg"
+      ],
+      "category": "instruments"
+    },
+    {
+      "id": "U56",
+      "zh": "冰锚",
+      "en": "Ice Anchor",
+      "revision": "U56-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U56-Ice-Anchor.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 358,
+      "triangles": {
+        "near": 907548,
+        "mid": 338328,
+        "far": 134220,
+        "hull": 134220
+      },
+      "blenderBounds": [
+        [
+          -6467.94970703125,
+          -3927.97802734375,
+          -1787.1046142578125
+        ],
+        [
+          5243.13134765625,
+          3926.6591796875,
+          3421.80419921875
+        ]
+      ],
+      "blenderCentre": [
+        -612.409,
+        -0.659,
+        817.35
+      ],
+      "gltfCentre": [
+        -612.409,
+        817.35,
+        0.659
+      ],
+      "sha256": {
+        "U56.blend": "7f3fdae66988306546e6c321632b66f9cb5f7a1ebeaaf16cb0fd1658a2981458",
+        "U56-near.glb": "e5efb70518cb4d46ed7cdd7b125874ab153afb05635421967bade8daa3ea7f24",
+        "U56-mid.glb": "423d21126c8826f9e454825e494fb53a94bf192fb3d66be267741e2e32a4c555",
+        "U56-far.glb": "a50690de0ad96b00da31759293dd6354fd43fb2c10e02a323e9e0fa506d69e15",
+        "U56-hull.glb": "d47f97a2ae77a42056cb7bde09aeaf22632878eaf9066d8cdcf2485bc279f507"
+      },
+      "sizeBytes": 52424788,
+      "archiveSHA256": "13252d0ae3e10091f980d699a9714932019db63aeb282b4a42dba78efb04c972",
+      "previews": [
+        "previews/U56/U56-1.jpg",
+        "previews/U56/U56-2.jpg",
+        "previews/U56/U56-3.jpg"
+      ],
+      "category": "instruments"
+    },
+    {
+      "id": "U57",
+      "zh": "星环冰雹图集",
+      "en": "Ring Hail",
+      "revision": "U57-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U57-Ring-Hail.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 19,
+      "triangles": {
+        "near": 235058,
+        "mid": 19680,
+        "far": 7644,
+        "hull": 7644
+      },
+      "blenderBounds": [
+        [
+          -855.3319702148438,
+          -311.12908935546875,
+          -136.97088623046875
+        ],
+        [
+          872.5982666015625,
+          303.20782470703125,
+          157.38592529296875
+        ]
+      ],
+      "blenderCentre": [
+        8.633,
+        -3.961,
+        10.208
+      ],
+      "gltfCentre": [
+        8.633,
+        10.208,
+        3.961
+      ],
+      "sha256": {
+        "U57.blend": "485333ae1c5acd0b47162e3ef2e0296c98e9c468d074d3b73fd8eff69d7e65a4",
+        "U57-near.glb": "7202917cae34db922760b14258d07c2686f5a72370bb0e13de734b6bc29fd62e",
+        "U57-mid.glb": "45b8bf7de57d7962928595df3a950286529318435ab61b2121ed11b1a2de6b69",
+        "U57-far.glb": "c8a33f49118f77ec244137e30fbc4fa1fafe9dbf4f2a58350861e571f8c6ade6",
+        "U57-hull.glb": "e220e9c8064df6fa09542beef9f0cc3966c9aef8f90eb7bce119d0f92df95cb9"
+      },
+      "sizeBytes": 13607218,
+      "archiveSHA256": "b8e107ddb8d1f95aa6df3495253262c2af40b7bbc0e2e3080f82e6166b288a1e",
+      "previews": [
+        "previews/U57/U57-1.jpg",
+        "previews/U57/U57-2.jpg",
+        "previews/U57/U57-3.jpg"
+      ],
+      "category": "ice"
+    },
+    {
+      "id": "U58",
+      "zh": "赤井熔岩洞",
+      "en": "Lava Tubes",
+      "revision": "U58-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U58-Lava-Tubes.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 1,
+      "triangles": {
+        "near": 1649984,
+        "mid": 381716,
+        "far": 113884,
+        "hull": 113884
+      },
+      "blenderBounds": [
+        [
+          -8256.1484375,
+          -9655.525390625,
+          -216.0
+        ],
+        [
+          8476.6962890625,
+          9583.365234375,
+          5512.01171875
+        ]
+      ],
+      "blenderCentre": [
+        110.274,
+        -36.08,
+        2648.006
+      ],
+      "gltfCentre": [
+        110.274,
+        2648.006,
+        36.08
+      ],
+      "sha256": {
+        "U58.blend": "45a8c850e57c8dac3d3ef5198401e072d76f14cffc887739efcc2ca6f62d3384",
+        "U58-near.glb": "a1709c9dc0b2a5ca7ab049633632232b136629af2ef7940c9a9b9096533e4786",
+        "U58-mid.glb": "f9ba416b0c80f7753878e77fc806d1cae9d86517a813f675aee4dfd3556c3e5f",
+        "U58-far.glb": "dac41927989adda182ce9b458b68118f31599b06f373f3a9e3c0eccdded23cc1",
+        "U58-hull.glb": "78f27af3877518bb1d4f9b1e08c76d659cdd89c66ddf2e66b24ff3d55a9f7710"
+      },
+      "sizeBytes": 187121671,
+      "archiveSHA256": "a2a4c4bd22246b842784e4fb1d9567073eeadcf6f21aa8453c577eca29892d16",
+      "previews": [
+        "previews/U58/U58-2.jpg",
+        "previews/U58/U58-1.jpg",
+        "previews/U58/U58-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U59",
+      "zh": "熔池溢流",
+      "en": "Lava Lake",
+      "revision": "U59-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U59-Lava-Lake.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 43,
+      "triangles": {
+        "near": 472624,
+        "mid": 128552,
+        "far": 32056,
+        "hull": 32056
+      },
+      "blenderBounds": [
+        [
+          -1398.917236328125,
+          -8290.0,
+          -10.253936767578125
+        ],
+        [
+          2034.084228515625,
+          8290.0,
+          1178.6815185546875
+        ]
+      ],
+      "blenderCentre": [
+        317.583,
+        0.0,
+        584.214
+      ],
+      "gltfCentre": [
+        317.583,
+        584.214,
+        -0.0
+      ],
+      "sha256": {
+        "U59.blend": "b119418225d1cfbfef1819d493882f1f9db7f5d25db24f3f9906da7e1924f36b",
+        "U59-near.glb": "e573e1be76573f8e0547687e9558364f6c082d973495ef6d445053f10650d670",
+        "U59-mid.glb": "009b00f71caa07e7957760db4676feb78ddde23053a5adf4743fe524e1fb312d",
+        "U59-far.glb": "d10a63ced890cc5b1b99a735ee27b5a75560a8d3f9b4671ef051ad50e3d2d99b",
+        "U59-hull.glb": "125811327d0454d3484d46dbbcae73fef234c1616410606cf1c346576ff42d2d"
+      },
+      "sizeBytes": 46665364,
+      "archiveSHA256": "454be43e0aa1c3a8f23c96abd722ca75b44f7d35f1d72a5c5ce90bd008247b3c",
+      "previews": [
+        "previews/U59/U59-3.jpg",
+        "previews/U59/U59-1.jpg",
+        "previews/U59/U59-2.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U60",
+      "zh": "柱状玄武岩",
+      "en": "Basalt Columns",
+      "revision": "U60-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U60-Basalt-Columns.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 98,
+      "triangles": {
+        "near": 716544,
+        "mid": 343668,
+        "far": 142420,
+        "hull": 142420
+      },
+      "blenderBounds": [
+        [
+          -5665.88134765625,
+          -8333.6484375,
+          250.30322265625
+        ],
+        [
+          6840.74560546875,
+          7120.92431640625,
+          5001.04541015625
+        ]
+      ],
+      "blenderCentre": [
+        587.432,
+        -606.362,
+        2625.674
+      ],
+      "gltfCentre": [
+        587.432,
+        2625.674,
+        606.362
+      ],
+      "sha256": {
+        "U60.blend": "d371bf82e79ca7249b4dafec810773b7e89f8336dae7b5be029f326e8849ca6f",
+        "U60-near.glb": "7a18915a9e4243e96e649f2017057ab30edf0f9fef6e16dbd39f68310636965a",
+        "U60-mid.glb": "b3c366649f703e7ff54040297c98f9e6c684c32365c1409ee47424f6780ed096",
+        "U60-far.glb": "6fb2e30c049d404fd46fa45507e516b4902a3fe14e9415cf52f90e9f1499c865",
+        "U60-hull.glb": "24bc71bbcb707f930c5052db22f9afbefbc286a3aae0b0832ad25c5c49290e70"
+      },
+      "sizeBytes": 90000752,
+      "archiveSHA256": "56682e2012f4d5b169528c54131b6a9709714a569b503f17e71c84d39f5239b6",
+      "previews": [
+        "previews/U60/U60-3.jpg",
+        "previews/U60/U60-1.jpg",
+        "previews/U60/U60-2.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U61",
+      "zh": "硫磺窟",
+      "en": "Sulphur Cavern",
+      "revision": "U61-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U61-Sulphur-Cavern.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 231,
+      "triangles": {
+        "near": 517206,
+        "mid": 226906,
+        "far": 37212,
+        "hull": 37212
+      },
+      "blenderBounds": [
+        [
+          -3657.503173828125,
+          421.90228271484375,
+          291.48358154296875
+        ],
+        [
+          431.0289306640625,
+          4289.92236328125,
+          2732.180908203125
+        ]
+      ],
+      "blenderCentre": [
+        -1613.237,
+        2355.912,
+        1511.832
+      ],
+      "gltfCentre": [
+        -1613.237,
+        1511.832,
+        -2355.912
+      ],
+      "sha256": {
+        "U61.blend": "5fdf9dec14cc8335363163dfba028b30cf4cd5f3971b64e6e1911eea0852e401",
+        "U61-near.glb": "6ee25115a1dae7e289a1f5c630d63d5c881209d7695d2e54bf5138f90cfbb3e3",
+        "U61-mid.glb": "64216c2f9728e6c9422fd166a6d255cc346c2ce0b1c367d508763444e98fcc4c",
+        "U61-far.glb": "0ba9b1f1724fffd8a46fd85ebecf88f6ecd41f21a52367ac830bbbc6f0edfb75",
+        "U61-hull.glb": "077ae3ac8f031c93bb3043834e3b3af86dcb23c4b4ea67ac74ad603101b062a3"
+      },
+      "sizeBytes": 65203724,
+      "archiveSHA256": "21165a7301346208a9644c39ddc9ef385db99535a41783685a9741f077292e12",
+      "previews": [
+        "previews/U61/U61-2.jpg",
+        "previews/U61/U61-1.jpg",
+        "previews/U61/U61-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U62",
+      "zh": "断层熔岩瀑布",
+      "en": "Lava Falls",
+      "revision": "U62-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U62-Lava-Falls.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 61,
+      "triangles": {
+        "near": 357646,
+        "mid": 80698,
+        "far": 18320,
+        "hull": 18320
+      },
+      "blenderBounds": [
+        [
+          161.50680541992188,
+          -1837.12451171875,
+          389.89569091796875
+        ],
+        [
+          2633.90283203125,
+          -44.45880126953125,
+          4105.70263671875
+        ]
+      ],
+      "blenderCentre": [
+        1397.705,
+        -940.792,
+        2247.799
+      ],
+      "gltfCentre": [
+        1397.705,
+        2247.799,
+        940.792
+      ],
+      "sha256": {
+        "U62.blend": "6b712f5467abf3262a8ba7ff7c08d89c9f4986d3a45fbbaf8367eeadba403a01",
+        "U62-near.glb": "bc30cabeda42e76308f3c40ab4fcd5a30d5c2d82183d3449b6ed9c8db18ebdf5",
+        "U62-mid.glb": "fdcc36dfcf61101dc7d4057146ca6e25393f216e25523f8e6ed7dd1c20ab1ae9",
+        "U62-far.glb": "eef872f5f0a40412a083f29f8180e5e9c19d8eb854d198fefc2e7d302388da5a",
+        "U62-hull.glb": "2f128d2417655e571c9be984f250aa9e14245e46e37a454a07088672ecd7e106"
+      },
+      "sizeBytes": 38617044,
+      "archiveSHA256": "095e8e87a060d43a6664d151083000f1ae2c73d3231123215a967132982fa918",
+      "previews": [
+        "previews/U62/U62-1.jpg",
+        "previews/U62/U62-2.jpg",
+        "previews/U62/U62-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U63",
+      "zh": "双窗火山口",
+      "en": "Caldera Rim",
+      "revision": "U63-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U63-Caldera-Rim.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 56,
+      "triangles": {
+        "near": 460116,
+        "mid": 141836,
+        "far": 40664,
+        "hull": 40664
+      },
+      "blenderBounds": [
+        [
+          -4624.0439453125,
+          -5937.00146484375,
+          974.40771484375
+        ],
+        [
+          5454.72509765625,
+          5745.31982421875,
+          6342.9658203125
+        ]
+      ],
+      "blenderCentre": [
+        415.341,
+        -95.841,
+        3658.687
+      ],
+      "gltfCentre": [
+        415.341,
+        3658.687,
+        95.841
+      ],
+      "sha256": {
+        "U63.blend": "492192a95bc6cad4c5f55225a1f942cf3d37ad1a90a3d66fdf662557af96b19b",
+        "U63-near.glb": "9bd46f31799bd7ca0a5d30d79988b5fff4c7e692cdd757528995d65d49411af3",
+        "U63-mid.glb": "52a51b40c80ec4b1d26eb4732fa6ccac34c20a833fb59c7f1109688c4f32d488",
+        "U63-far.glb": "f34e7930f455c21d26e44b0624f4441eb7670ce01f171115c739c161a9cc76d1",
+        "U63-hull.glb": "87f56b0315207216f9f1bb1de4eec52d3eeaccdcdc2fd8e88ccdb60b57c9cce7"
+      },
+      "sizeBytes": 65753083,
+      "archiveSHA256": "762093a08652f0bea7e17594bf1fdf9dc253f91b752f468cfc92e47d9f395f41",
+      "previews": [
+        "previews/U63/U63-1.jpg",
+        "previews/U63/U63-2.jpg",
+        "previews/U63/U63-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U64",
+      "zh": "山麓熔岩流",
+      "en": "Lava Runout",
+      "revision": "U64-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U64-Lava-Runout.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 288,
+      "triangles": {
+        "near": 734206,
+        "mid": 189296,
+        "far": 40920,
+        "hull": 40920
+      },
+      "blenderBounds": [
+        [
+          -8564.404296875,
+          -6927.6796875,
+          -656.898681640625
+        ],
+        [
+          6867.38232421875,
+          8677.91796875,
+          4581.36474609375
+        ]
+      ],
+      "blenderCentre": [
+        -848.511,
+        875.119,
+        1962.233
+      ],
+      "gltfCentre": [
+        -848.511,
+        1962.233,
+        -875.119
+      ],
+      "sha256": {
+        "U64.blend": "4d039e629d5377b44c289b92790e9b7016050d5f0751f4d9e4850cf3a029ed69",
+        "U64-near.glb": "34f9d984dda519207fa930402b73634074fb48031481044b86811ba6bb212bb6",
+        "U64-mid.glb": "3c3667685666e059eb8dc6fe915112468a3ac12b645702c19c1a7a1e1c944d49",
+        "U64-far.glb": "2adf7833da509b77d50da60bb1c8ef9122ffa20c9275e3c0adfbe992612dc7aa",
+        "U64-hull.glb": "2be1cc2c592b17056c87f4f73e9fe91f53528c6cbe315764b8efc500a6652c38"
+      },
+      "sizeBytes": 68194462,
+      "archiveSHA256": "4bb736b59f5f2139f4676159444dfe6d8d6c16b214d96409e17f72ce450f5e1e",
+      "previews": [
+        "previews/U64/U64-2.jpg",
+        "previews/U64/U64-1.jpg",
+        "previews/U64/U64-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U65",
+      "zh": "火山泥流扇",
+      "en": "Lahar Fan",
+      "revision": "U65-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U65-Lahar-Fan.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 182,
+      "triangles": {
+        "near": 930784,
+        "mid": 226162,
+        "far": 53540,
+        "hull": 45156
+      },
+      "blenderBounds": [
+        [
+          -14983.0,
+          -14982.9658203125,
+          -1009.9999389648438
+        ],
+        [
+          14983.0,
+          14982.9658203125,
+          2046.94287109375
+        ]
+      ],
+      "blenderCentre": [
+        0.0,
+        0.0,
+        518.471
+      ],
+      "gltfCentre": [
+        0.0,
+        518.471,
+        -0.0
+      ],
+      "sha256": {
+        "U65.blend": "d19cd4784cd6cd1e6bb99c40a601a4b292c0b3c9c21e3233ecfaa8a506af28bd",
+        "U65-near.glb": "cbd28e86346a08dce52aed3e614d010bb230b88e4a380b376e0d35f12384f609",
+        "U65-mid.glb": "31c962acb738e2ebcdc170b781ed8348815da77997d3c51e951c5fa06b1fe90f",
+        "U65-far.glb": "1e15ce119680beb1d7c334893845b06ac8d78996a36918b31182197cf4d842fc",
+        "U65-hull.glb": "e7f8344c2606a0817023973f0ca8ef91262c036daa0a7130ed1ca49169398948"
+      },
+      "sizeBytes": 101547922,
+      "archiveSHA256": "4b74547cf4c9e58d79de253486abce48b39fc9416f9e29b9535269c12875dc8d",
+      "previews": [
+        "previews/U65/U65-2.jpg",
+        "previews/U65/U65-1.jpg",
+        "previews/U65/U65-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U66",
+      "zh": "熔岩飞溅图集",
+      "en": "Lava Spatter",
+      "revision": "U66-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U66-Lava-Spatter.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 8,
+      "triangles": {
+        "near": 19920,
+        "mid": 1248,
+        "far": 448,
+        "hull": 448
+      },
+      "blenderBounds": [
+        [
+          -6.8789544105529785,
+          -3.2542383670806885,
+          -1.5453499555587769
+        ],
+        [
+          6.724909782409668,
+          3.461422920227051,
+          1.5453499555587769
+        ]
+      ],
+      "blenderCentre": [
+        -0.077,
+        0.104,
+        0.0
+      ],
+      "gltfCentre": [
+        -0.077,
+        0.0,
+        -0.104
+      ],
+      "sha256": {
+        "U66.blend": "adc24c946632de488082aef7344e9c7b4e20992e73cebe0f8b9fadd7e55a4835",
+        "U66-near.glb": "e21fd97d700f1c9e27ebbb104e6ff23085d5f5fd766c4b3bf9dafe9de1837731",
+        "U66-mid.glb": "01af296ad59abb75739afc65dff1b9e46ce041a8173b3e271bcca62e718ae731",
+        "U66-far.glb": "2a5ec5d59fb0392fe0c1a721190304a7f9206f645cbd98791f6f4d44f6533789",
+        "U66-hull.glb": "b5493794c5fb88c7c918c727b772d4a41958d5055717e693d62515cef8e4157e"
+      },
+      "sizeBytes": 17023629,
+      "archiveSHA256": "98de2ca86c3fe13b13cc8f2c4192ad73c8d91890d49aadd190352a2ddc8c4db7",
+      "previews": [
+        "previews/U66/U66-1.jpg",
+        "previews/U66/U66-2.jpg",
+        "previews/U66/U66-3.jpg"
+      ],
+      "category": "lava"
+    },
+    {
+      "id": "U67",
+      "zh": "三孔海门",
+      "en": "Sea Gates",
+      "revision": "U67-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U67-Sea-Gates.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 1,
+      "triangles": {
+        "near": 783084,
+        "mid": 119484,
+        "far": 26588,
+        "hull": 26588
+      },
+      "blenderBounds": [
+        [
+          -4193.26220703125,
+          -5327.68212890625,
+          -556.4422607421875
+        ],
+        [
+          3547.050048828125,
+          -2219.68994140625,
+          2082.066162109375
+        ]
+      ],
+      "blenderCentre": [
+        -323.106,
+        -3773.686,
+        762.812
+      ],
+      "gltfCentre": [
+        -323.106,
+        762.812,
+        3773.686
+      ],
+      "sha256": {
+        "U67.blend": "2914ef8a7583078f8b9508c3b19997282879e3bb542d49f576fbfdd88f38ac5b",
+        "U67-near.glb": "a7da967ab35b9de3b5d984a4c927d52a101f5ce8ac1a2c22b29de293df5ec805",
+        "U67-mid.glb": "9a28d2558b0795223573c17cec7f628c34ebcb6f8f76710c21a6571df1532325",
+        "U67-far.glb": "ce0761317435eacbb0a523f509f8994148950b437564ccad432be66a5e10bdd8",
+        "U67-hull.glb": "7fb4d064a5e5b73dfa0db8056323bb9859adbdbd4695865ea389d0bbbb0d43ff"
+      },
+      "sizeBytes": 85418487,
+      "archiveSHA256": "df36f70828d9b7eddbf1721880d5f98b433ad5a6f864eaa1174bd2fe2379e45b",
+      "previews": [
+        "previews/U67/U67-1.jpg",
+        "previews/U67/U67-2.jpg",
+        "previews/U67/U67-3.jpg"
+      ],
+      "category": "coast"
+    },
+    {
+      "id": "U68",
+      "zh": "塌陷蓝洞",
+      "en": "Cenote",
+      "revision": "U68-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U68-Cenote.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 1,
+      "triangles": {
+        "near": 855856,
+        "mid": 138548,
+        "far": 21564,
+        "hull": 21564
+      },
+      "blenderBounds": [
+        [
+          2446.46435546875,
+          -1939.2532958984375,
+          -393.9185485839844
+        ],
+        [
+          5558.6474609375,
+          655.499267578125,
+          1254.942138671875
+        ]
+      ],
+      "blenderCentre": [
+        4002.556,
+        -641.877,
+        430.512
+      ],
+      "gltfCentre": [
+        4002.556,
+        430.512,
+        641.877
+      ],
+      "sha256": {
+        "U68.blend": "c51334329754d1ed268025b235fd2681a565786ab4f8c9497633dd4accdc4427",
+        "U68-near.glb": "8b77ef75fc55110fd8911ff71089bb40ac8757e0cfbc838a37400268c4bf86f4",
+        "U68-mid.glb": "97879f85bb05d8232ae247e8d51e8ee125c1aeef6e389f49ee80087ecf2683b8",
+        "U68-far.glb": "964c16fb91b7a1efde333b9be9ac21407054e231111bcb58f6a5cc0b4c67d7fa",
+        "U68-hull.glb": "27a95fe17a38b4fcc84f9a342d1c84494e17af18a952ee75770c985c1fed2aaf"
+      },
+      "sizeBytes": 91556286,
+      "archiveSHA256": "31ce8dd2d920cb66db4d0759ebc0ad025294ff192dca208a3f0cc1b05fe64445",
+      "previews": [
+        "previews/U68/U68-1.jpg",
+        "previews/U68/U68-2.jpg",
+        "previews/U68/U68-3.jpg"
+      ],
+      "category": "coast"
+    },
+    {
+      "id": "U69",
+      "zh": "西岬海蚀柱",
+      "en": "Sea Stacks",
+      "revision": "U69-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U69-Sea-Stacks.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 48,
+      "triangles": {
+        "near": 794168,
+        "mid": 170380,
+        "far": 53400,
+        "hull": 53400
+      },
+      "blenderBounds": [
+        [
+          -8484.5419921875,
+          -6425.33154296875,
+          -500.033447265625
+        ],
+        [
+          -5119.71484375,
+          -916.370361328125,
+          1354.1553955078125
+        ]
+      ],
+      "blenderCentre": [
+        -6802.128,
+        -3670.851,
+        427.061
+      ],
+      "gltfCentre": [
+        -6802.128,
+        427.061,
+        3670.851
+      ],
+      "sha256": {
+        "U69.blend": "398f450fe97d6c3cc5e320b70cddfd56a4d050aecd03fa402a602c166950265e",
+        "U69-near.glb": "051b8e26af97b1310ffafa60561fdc4837e6dc00460f29d960a1ab42c0755a60",
+        "U69-mid.glb": "16adedfca4f5ee5910b3a862420a3d69a0c6ac77bd4ceb1a26044e244de40706",
+        "U69-far.glb": "303d21e5458c7653c32016827bdf8ccefcbb272f2b50f1b550872301d37e7176",
+        "U69-hull.glb": "cfda2ec846cec6535b8d541ca856a88fafd6433e5f05adb81fb5839895aef5a7"
+      },
+      "sizeBytes": 76105955,
+      "archiveSHA256": "89ec044eb42f39913d0c6644950050a2454ce38a580f61fb92505c71beb56600",
+      "previews": [
+        "previews/U69/U69-1.jpg",
+        "previews/U69/U69-2.jpg",
+        "previews/U69/U69-3.jpg"
+      ],
+      "category": "coast"
+    },
+    {
+      "id": "U70",
+      "zh": "群贝滩",
+      "en": "Shell Bank",
+      "revision": "U70-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U70-Shell-Bank.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 626,
+      "triangles": {
+        "near": 1598116,
+        "mid": 441072,
+        "far": 90592,
+        "hull": 90592
+      },
+      "blenderBounds": [
+        [
+          -8102.6826171875,
+          -5590.60400390625,
+          -59.90971374511719
+        ],
+        [
+          4834.8115234375,
+          -74.2188720703125,
+          874.604248046875
+        ]
+      ],
+      "blenderCentre": [
+        -1633.936,
+        -2832.411,
+        407.347
+      ],
+      "gltfCentre": [
+        -1633.936,
+        407.347,
+        2832.411
+      ],
+      "sha256": {
+        "U70.blend": "d77e0bea6eb045ff4ecb283a3300237807165a4080f8364c7d8221d9fc31e68e",
+        "U70-near.glb": "b6dfe7261326d89c2bf6ac1bf9c24ad1349cbd532b57688515ee10a74dc896ad",
+        "U70-mid.glb": "b1a064444fd08a78c844781daad9817d0dab879ce697c33e09b7b96e5e3a50cd",
+        "U70-far.glb": "e8466345d2652dd30ad9029e1071ad5e6ea3f3b9e34807271777da26d792c548",
+        "U70-hull.glb": "09b2e73f47da8e1cd615150eb7c452cd3ae9efd9bacb256c213464a27bef9a64"
+      },
+      "sizeBytes": 135467213,
+      "archiveSHA256": "a1682b1d6453e1610dac3404f27196e8d7ea0835821fbb6307180b32f6055148",
+      "previews": [
+        "previews/U70/U70-1.jpg",
+        "previews/U70/U70-2.jpg",
+        "previews/U70/U70-3.jpg"
+      ],
+      "category": "flora"
+    },
+    {
+      "id": "U71",
+      "zh": "潮母树",
+      "en": "Brine Tree",
+      "revision": "U71-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U71-Brine-Tree.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 123,
+      "triangles": {
+        "near": 730912,
+        "mid": 211954,
+        "far": 50750,
+        "hull": 50750
+      },
+      "blenderBounds": [
+        [
+          -4491.57568359375,
+          -1604.587158203125,
+          -334.3495178222656
+        ],
+        [
+          -232.683837890625,
+          4167.1953125,
+          3273.260009765625
+        ]
+      ],
+      "blenderCentre": [
+        -2362.13,
+        1281.304,
+        1469.455
+      ],
+      "gltfCentre": [
+        -2362.13,
+        1469.455,
+        -1281.304
+      ],
+      "sha256": {
+        "U71.blend": "bd613842d9e0ad309783b70657ba1a345ee77d00ca283f0607eed74031e5eb27",
+        "U71-near.glb": "32a4713ca9d249d3d7aab23e551959fcca74c96efc5896f7a318b06f58f6596b",
+        "U71-mid.glb": "c4f981f11df483ab88c3e67805b3a362560466bd570008850379a9e8de8a3b9b",
+        "U71-far.glb": "45d05650d9e2e082b19143e714d2c1189759998277951c2566e4b67f15ec3593",
+        "U71-hull.glb": "9bafa51c211c4740a9eb5e93fd750ddbeb4bb9bdc8deb478ddfb57d20f82b333"
+      },
+      "sizeBytes": 58049326,
+      "archiveSHA256": "2a01ecd3951de78e5540ee8fdfeb8a0d057b5bd68ef647e9478d75b0b138d7bf",
+      "previews": [
+        "previews/U71/U71-1.jpg",
+        "previews/U71/U71-2.jpg",
+        "previews/U71/U71-3.jpg"
+      ],
+      "category": "flora"
+    },
+    {
+      "id": "U72",
+      "zh": "潮间带树冠",
+      "en": "Tidal Canopy",
+      "revision": "U72-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U72-Tidal-Canopy.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 706,
+      "triangles": {
+        "near": 2259838,
+        "mid": 858710,
+        "far": 123024,
+        "hull": 123024
+      },
+      "blenderBounds": [
+        [
+          -4675.30322265625,
+          -1355.0538330078125,
+          177.00872802734375
+        ],
+        [
+          -972.734375,
+          4397.7802734375,
+          3429.551025390625
+        ]
+      ],
+      "blenderCentre": [
+        -2824.019,
+        1521.363,
+        1803.28
+      ],
+      "gltfCentre": [
+        -2824.019,
+        1803.28,
+        -1521.363
+      ],
+      "sha256": {
+        "U72.blend": "b8d4af032a563e1edfb1a2ef0e486a4b080841b8e027fa2644af86f2ef12bc0e",
+        "U72-near.glb": "22a5a15b3ff30b3022f20812b7b75545dabe80d0ad0a5102f7ded5375ba67d3b",
+        "U72-mid.glb": "9530c2d5a16395300e360099e51b212897b084755162e0ac0b5e490f82cb34f4",
+        "U72-far.glb": "5b7d9836aa2d499fda0188caf1862bb1de363afe7983b1fa1ce44c2b24f4f84a",
+        "U72-hull.glb": "f2596f3917ea32b86302b1f3f4c03a8acb3ad62cb574c1280f7a1cc39558fa00"
+      },
+      "sizeBytes": 185607340,
+      "archiveSHA256": "a30f261bdaf0245fcb379991f4471fb7f4d4d89cd247303d1ec89aeec587818d",
+      "previews": [
+        "previews/U72/U72-1.jpg",
+        "previews/U72/U72-2.jpg",
+        "previews/U72/U72-3.jpg"
+      ],
+      "category": "flora"
+    },
+    {
+      "id": "U73",
+      "zh": "望潮埠",
+      "en": "Tidal Wharf",
+      "revision": "U73-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U73-Tidal-Wharf.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 1014,
+      "triangles": {
+        "near": 916306,
+        "mid": 376876,
+        "far": 135356,
+        "hull": 135356
+      },
+      "blenderBounds": [
+        [
+          -978.8844604492188,
+          1905.8306884765625,
+          -156.0383758544922
+        ],
+        [
+          2424.85693359375,
+          4493.48046875,
+          679.7603149414062
+        ]
+      ],
+      "blenderCentre": [
+        722.986,
+        3199.656,
+        261.861
+      ],
+      "gltfCentre": [
+        722.986,
+        261.861,
+        -3199.656
+      ],
+      "sha256": {
+        "U73.blend": "9128d2c9d5767cb0d1aa4d02fe392c66c8a4eceef19b3391bf5584dca55dac3b",
+        "U73-near.glb": "d8b22e6f766a9da7b44ecf1877d8cc8ff1741bec6404105f8a8844a82b69ad9d",
+        "U73-mid.glb": "390b59b3f430cb801584bae4a45013942e2aa4c09cccb3110a0101d51bf4d263",
+        "U73-far.glb": "e0264fef8c8d2210d36b5620822a11cc5eb84dfeb433ba4c6ba5349bab3df6dc",
+        "U73-hull.glb": "6c4d87236dfd107d97f17fc11644c3fefba642a33d1ccc19f49e82e619b2ce25"
+      },
+      "sizeBytes": 72181557,
+      "archiveSHA256": "b446badac1f16c304934ccfaeeda67dd376b603f6fa67f300e1902731b2f8be8",
+      "previews": [
+        "previews/U73/U73-1.jpg",
+        "previews/U73/U73-2.jpg",
+        "previews/U73/U73-3.jpg"
+      ],
+      "category": "port"
+    },
+    {
+      "id": "U74",
+      "zh": "夜萤湾灯塔",
+      "en": "Firefly Bay Lighthouse",
+      "revision": "U74-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U74-Firefly-Bay-Lighthouse.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 71,
+      "triangles": {
+        "near": 118680,
+        "mid": 59132,
+        "far": 25286,
+        "hull": 25286
+      },
+      "blenderBounds": [
+        [
+          956.84716796875,
+          2573.5,
+          -97.3518295288086
+        ],
+        [
+          1557.460205078125,
+          3002.5,
+          1437.989990234375
+        ]
+      ],
+      "blenderCentre": [
+        1257.154,
+        2788.0,
+        670.319
+      ],
+      "gltfCentre": [
+        1257.154,
+        670.319,
+        -2788.0
+      ],
+      "sha256": {
+        "U74.blend": "560f861e32ad540d2d6d7590769ab28003dcbc46ee95c3f5fe94c050b6cc644c",
+        "U74-near.glb": "4c40faba2bee13aff7d86c3d7fff7c0731892c96a5e1191c23621801741b44de",
+        "U74-mid.glb": "de851789457669ff8e2fa22e0fa9db99f8d6163a1259ac96f8a05b8cc796c60c",
+        "U74-far.glb": "6aa806db4efd562c60297e67dd3835f04a8ed38588a5000baa32f47d5b0e5edf",
+        "U74-hull.glb": "7dc696cdc5f36c38bf292dd51b2f714e47286a4142c824e114e073a17d85a81e"
+      },
+      "sizeBytes": 9532577,
+      "archiveSHA256": "a3d5f13ce1b47c20a62cd8da7125221277268fe328dfa947075b1a9e9fca2748",
+      "previews": [
+        "previews/U74/U74-1.jpg",
+        "previews/U74/U74-2.jpg",
+        "previews/U74/U74-3.jpg"
+      ],
+      "category": "port"
+    },
+    {
+      "id": "U75",
+      "zh": "港湾船队与潮轮",
+      "en": "Harbour Fleet",
+      "revision": "U75-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U75-Harbour-Fleet.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 141,
+      "triangles": {
+        "near": 217120,
+        "mid": 93874,
+        "far": 49586,
+        "hull": 49586
+      },
+      "blenderBounds": [
+        [
+          -633.1580810546875,
+          -1844.1700439453125,
+          -258.5190124511719
+        ],
+        [
+          2478.742431640625,
+          3158.034423828125,
+          265.1282043457031
+        ]
+      ],
+      "blenderCentre": [
+        922.792,
+        656.932,
+        3.305
+      ],
+      "gltfCentre": [
+        922.792,
+        3.305,
+        -656.932
+      ],
+      "sha256": {
+        "U75.blend": "cc3be33c73f466f15001de60b52c00359688ff383a1d29c30a0d311b96d90141",
+        "U75-near.glb": "45b94607cc40c7b89e367d8fb6a62dca507da0d22723a8126cbbebdb4370d143",
+        "U75-mid.glb": "1d9fbbeef7f2da2a082fa9920775d9e691e0a54d952e927a1a3f11a74e78da08",
+        "U75-far.glb": "fad67c94b1a7b88200b48f404bd3ab393a5b8fe9cda1c51e5e5455c56ffd8ec1",
+        "U75-hull.glb": "55e077ddaea185f267911bbca4bca44d9189f553659195c8ee5a741216dbec0b"
+      },
+      "sizeBytes": 17807806,
+      "archiveSHA256": "44c1febbbb4caf7d74add68797fb6c4cf991186aa44a3eafb726d0c58f8a3949",
+      "previews": [
+        "previews/U75/U75-2.jpg",
+        "previews/U75/U75-1.jpg",
+        "previews/U75/U75-3.jpg"
+      ],
+      "category": "port"
+    },
+    {
+      "id": "U76",
+      "zh": "游烛",
+      "en": "Sail Serpent",
+      "revision": "U76-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U76-Sail-Serpent.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 90,
+      "triangles": {
+        "near": 483054,
+        "mid": 125482,
+        "far": 19776,
+        "hull": 19776
+      },
+      "blenderBounds": [
+        [
+          -173.30099487304688,
+          -416.4998779296875,
+          -42.98200607299805
+        ],
+        [
+          173.3087158203125,
+          233.72283935546875,
+          128.1722412109375
+        ]
+      ],
+      "blenderCentre": [
+        0.004,
+        -91.389,
+        42.595
+      ],
+      "gltfCentre": [
+        0.004,
+        42.595,
+        91.389
+      ],
+      "sha256": {
+        "U76.blend": "1537990d6316a6520889773f2d39b84394744ee3a21ffaa801d751bc63ccd5f7",
+        "U76-near.glb": "9cde206a1ffbb6d29c970084b9552fb76c9bc52a26722186d7abaca02e33781b",
+        "U76-mid.glb": "919c93805586bb9dd822f9f43fa096c29b0e1b89de9529022bfbb48aad6e06b3",
+        "U76-far.glb": "c6b56f0b6bf9ff94bf5e8d88914871cf37945f5b6be0582c64ebfcc66c2f8aca",
+        "U76-hull.glb": "a658f33156c0ed055b69c4f0d7bfb3fb39c8f00b181fcf8bbb530705263d526f"
+      },
+      "sizeBytes": 38512569,
+      "archiveSHA256": "06f10a048fdf35d7f45a4bd543260e64c5fcf928ae4230fbde0f9bb973da52e5",
+      "previews": [
+        "previews/U76/U76-1.jpg",
+        "previews/U76/U76-2.jpg",
+        "previews/U76/U76-3.jpg"
+      ],
+      "category": "life"
+    },
+    {
+      "id": "U77",
+      "zh": "夜萤湾飞蛾",
+      "en": "Night Moths",
+      "revision": "U77-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U77-Night-Moths.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 143,
+      "triangles": {
+        "near": 633998,
+        "mid": 26864,
+        "far": 2976,
+        "hull": 2976
+      },
+      "blenderBounds": [
+        [
+          -51.687007904052734,
+          -10.001757621765137,
+          -1.7915420532226562
+        ],
+        [
+          53.70530700683594,
+          5.382490634918213,
+          2.3152828216552734
+        ]
+      ],
+      "blenderCentre": [
+        1.009,
+        -2.31,
+        0.262
+      ],
+      "gltfCentre": [
+        1.009,
+        0.262,
+        2.31
+      ],
+      "sha256": {
+        "U77.blend": "fa03251f20e7323586286f724e86fbf691d6551ed63809ca2ae6cdf551fb8bac",
+        "U77-near.glb": "ca93ef0a13a4bf570ad5aa15a0cf72b2559ce56b1ea0f4be0bc4eb52106d142f",
+        "U77-mid.glb": "55a936767a14dbbd1a933b793d8a5ef1da3e5202f44c2fcad760b148f555e788",
+        "U77-far.glb": "c315c489726133993dac310ed743ce132ecebf4f65f8cccb148b17cfae81c63f",
+        "U77-hull.glb": "ad1a9183e73d18cec7003e2e76da71ea71ddf17ef4850ff85631234d66713840"
+      },
+      "sizeBytes": 32916188,
+      "archiveSHA256": "33fed31b3d50a2ab7e01733943b8a004dac06e4f85fc53f1a6e5e775e880a887",
+      "previews": [
+        "previews/U77/U77-3.jpg",
+        "previews/U77/U77-1.jpg",
+        "previews/U77/U77-2.jpg"
+      ],
+      "category": "life"
+    },
+    {
+      "id": "U78",
+      "zh": "潮镜植物图集",
+      "en": "Coastal Flora",
+      "revision": "U78-v06",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U78-Coastal-Flora.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 110,
+      "triangles": {
+        "near": 985706,
+        "mid": 103204,
+        "far": 9834,
+        "hull": 9834
+      },
+      "blenderBounds": [
+        [
+          -749.0230712890625,
+          -571.5806884765625,
+          -93.2685546875
+        ],
+        [
+          753.2119140625,
+          574.9044189453125,
+          116.51726531982422
+        ]
+      ],
+      "blenderCentre": [
+        2.094,
+        1.662,
+        11.624
+      ],
+      "gltfCentre": [
+        2.094,
+        11.624,
+        -1.662
+      ],
+      "sha256": {
+        "U78.blend": "f187c13e59bb9bebe464e98099af183353ed9cd2a261d5dc3a537c9a3f9a9221",
+        "U78-near.glb": "91f6b1c378d0c88afc2eb885cd43b27879c356ca441f762437f67c822a3887d9",
+        "U78-mid.glb": "12a725957dc3d073d9d0570605a5422495894d53ab338f230a56feeca658d24c",
+        "U78-far.glb": "554bf5c7d3f17da809c2880138ae344a0701eb92532465156eada81304bf0831",
+        "U78-hull.glb": "dfad1dd5f2d6d77b2a876fdd06dc32d5ba0a4c485e758a6eea249d49f3416249"
+      },
+      "sizeBytes": 54927011,
+      "archiveSHA256": "7de0e52ec8f88f80549b13ea6b625644637c7fc4fcafb29e6656a83086bed85e",
+      "previews": [
+        "previews/U78/U78-2.jpg",
+        "previews/U78/U78-1.jpg",
+        "previews/U78/U78-3.jpg"
+      ],
+      "category": "flora"
+    },
+    {
+      "id": "U79",
+      "zh": "海岸岩层图集",
+      "en": "Coastal Geology",
+      "revision": "U79-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U79-Coastal-Geology.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 20,
+      "triangles": {
+        "near": 1217320,
+        "mid": 121644,
+        "far": 21668,
+        "hull": 21668
+      },
+      "blenderBounds": [
+        [
+          -800.6538696289062,
+          -615.7638549804688,
+          -59.652217864990234
+        ],
+        [
+          812.0361328125,
+          626.7938842773438,
+          104.1122817993164
+        ]
+      ],
+      "blenderCentre": [
+        5.691,
+        5.515,
+        22.23
+      ],
+      "gltfCentre": [
+        5.691,
+        22.23,
+        -5.515
+      ],
+      "sha256": {
+        "U79.blend": "0641e27d2386fd0780d78a773d4c7dd48edebafedd4214d6da9a0c1012960b26",
+        "U79-near.glb": "b8c73a7c5242b278377c9588850b5ff1bcd3f3836771cdd0e861c1536dec8bc8",
+        "U79-mid.glb": "f62039d024e72bdd2494e700ced328fcf53a412f25b713f6f3ea9390cc603d03",
+        "U79-far.glb": "b679c9a5504fb1c321da38c35e3df7fe92b975d9bb062253fa480e7ff1fa392e",
+        "U79-hull.glb": "2d20ee8d057683fbc4545a1d76234f423cd01e79f7f3cf6d85ce3545a7afe5dd"
+      },
+      "sizeBytes": 80471644,
+      "archiveSHA256": "1fb5a6abcacaf524c3f6f1d3bc7e6054a36bd728e0b6934acc1180c2b04c85d5",
+      "previews": [
+        "previews/U79/U79-1.jpg",
+        "previews/U79/U79-2.jpg",
+        "previews/U79/U79-3.jpg"
+      ],
+      "category": "coast"
+    },
+    {
+      "id": "U80",
+      "zh": "林下植被图集",
+      "en": "Understory",
+      "revision": "U80-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U80-Understory.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 49,
+      "triangles": {
+        "near": 360206,
+        "mid": 22206,
+        "far": 2140,
+        "hull": 2140
+      },
+      "blenderBounds": [
+        [
+          -722.4799194335938,
+          -541.2374267578125,
+          -9.510299682617188
+        ],
+        [
+          711.0293579101562,
+          198.67355346679688,
+          20.870525360107422
+        ]
+      ],
+      "blenderCentre": [
+        -5.725,
+        -171.282,
+        5.68
+      ],
+      "gltfCentre": [
+        -5.725,
+        5.68,
+        171.282
+      ],
+      "sha256": {
+        "U80.blend": "9251d24815ae14eec0978993042ca6a02a59143da54526ef32af7610b6cc4ca3",
+        "U80-near.glb": "4f705efba230dd7673805186446a3dcd504cfeafd44519497f61ced254210362",
+        "U80-mid.glb": "ca67ca06d5a74db01f001f92ee95f0ba223f5c4fe8fd70e174ae49af4ce6716f",
+        "U80-far.glb": "af1bf53ca3b3bae5b6b9777412b3d3d3c6dcdc7afa0f364312361c8d27a12595",
+        "U80-hull.glb": "0ccab7fdf40e6aad40bd785d7fbbe0693b94fbcfc9fecf11145749c598f6f452"
+      },
+      "sizeBytes": 18086423,
+      "archiveSHA256": "6d9d2efa476122932c1ebbccdd6fff7539d3dc78fea95a69c33fb5250898ae28",
+      "previews": [
+        "previews/U80/U80-2.jpg",
+        "previews/U80/U80-1.jpg",
+        "previews/U80/U80-3.jpg"
+      ],
+      "category": "flora"
+    },
+    {
+      "id": "U81",
+      "zh": "古盐岸",
+      "en": "Ancient Salt Banks",
+      "revision": "U81-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U81-Ancient-Salt-Banks.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 1,
+      "triangles": {
+        "near": 1209900,
+        "mid": 196016,
+        "far": 34816,
+        "hull": 34816
+      },
+      "blenderBounds": [
+        [
+          -6309.025390625,
+          -13668.22265625,
+          -269.309814453125
+        ],
+        [
+          2.611328125,
+          11906.642578125,
+          2932.864990234375
+        ]
+      ],
+      "blenderCentre": [
+        -3153.207,
+        -880.79,
+        1331.778
+      ],
+      "gltfCentre": [
+        -3153.207,
+        1331.778,
+        880.79
+      ],
+      "sha256": {
+        "U81.blend": "38e5ee2f5385e14e6d5cebba64b2e6f8adb9be74214ff389e2f5b05ffcab3917",
+        "U81-near.glb": "0fc93a3e58ac2886fc8bb9ddc4643d18c432c3e65b4e32d891749a36e707d1b5",
+        "U81-mid.glb": "50f51b7da22c1df1690bee5dfd77585eb37d32aa15a759954eb07bf59a6e8cc9",
+        "U81-far.glb": "791728d0af2e75608cc57ccba9164b7329bc7146c7c4fbddb2e42fc3d6d3695c",
+        "U81-hull.glb": "1425707110743b7df12df0dda8e26407a96b28015606c5e21c38f26a13ca0bda"
+      },
+      "sizeBytes": 133953349,
+      "archiveSHA256": "6fe612984e7b89f3444811b966314b86bd631797d46c8ad49abc717feb53da36",
+      "previews": [
+        "previews/U81/U81-1.jpg",
+        "previews/U81/U81-2.jpg",
+        "previews/U81/U81-3.jpg"
+      ],
+      "category": "salt"
+    },
+    {
+      "id": "U82",
+      "zh": "盐海褶皱带",
+      "en": "Fold Belt",
+      "revision": "U82-v04",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U82-Fold-Belt.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 1,
+      "triangles": {
+        "near": 1081896,
+        "mid": 175196,
+        "far": 31204,
+        "hull": 31204
+      },
+      "blenderBounds": [
+        [
+          -1360.724609375,
+          -12529.3056640625,
+          -254.58868408203125
+        ],
+        [
+          5955.37353515625,
+          12552.005859375,
+          2673.807373046875
+        ]
+      ],
+      "blenderCentre": [
+        2297.324,
+        11.35,
+        1209.609
+      ],
+      "gltfCentre": [
+        2297.324,
+        1209.609,
+        -11.35
+      ],
+      "sha256": {
+        "U82.blend": "1ec5c27ecc5df415025676ebf3831c3270ce3ed3b1182a0b29aca140fa36b700",
+        "U82-near.glb": "5ec3593d416d781167eaf4d1f90466592ccf17fb95148e7bf7898d1e8e8fa4f7",
+        "U82-mid.glb": "4280d65776fc7dafd7e70e519b2fae83dfc7d00329a4a6d6f6de5bba2472d6af",
+        "U82-far.glb": "7051e49bb4907744b2c66fd101222c539490028f3e2ee2b5040107ef3aeed2ba",
+        "U82-hull.glb": "3f2ff7f996607afda47f18fa66f591902ddde0cb2900a02c77362a2751943045"
+      },
+      "sizeBytes": 118420827,
+      "archiveSHA256": "15326f9fb8f73e6099cd5e4cc9095f328692c6591672bc96ef412c144c339457",
+      "previews": [
+        "previews/U82/U82-1.jpg",
+        "previews/U82/U82-2.jpg",
+        "previews/U82/U82-3.jpg"
+      ],
+      "category": "salt"
+    },
+    {
+      "id": "U83",
+      "zh": "石帆拱桥",
+      "en": "Stone Sails",
+      "revision": "U83-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U83-Stone-Sails.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 13,
+      "triangles": {
+        "near": 680260,
+        "mid": 86744,
+        "far": 16288,
+        "hull": 16288
+      },
+      "blenderBounds": [
+        [
+          -1996.5064697265625,
+          -1242.8302001953125,
+          177.7088623046875
+        ],
+        [
+          1594.3399658203125,
+          947.8367919921875,
+          2557.755126953125
+        ]
+      ],
+      "blenderCentre": [
+        -201.083,
+        -147.497,
+        1367.732
+      ],
+      "gltfCentre": [
+        -201.083,
+        1367.732,
+        147.497
+      ],
+      "sha256": {
+        "U83.blend": "437ce239af439bc651db7c7c0d8efd1c475dbe134a8a0611c5906d4e5b512cdd",
+        "U83-near.glb": "e0cacf7706ff0f8485a528e1778d01bd289b769c40661794701437be009fa12b",
+        "U83-mid.glb": "d46d73bfa4f354b619b8eaba6619a178e47c727f8320d11f6ac2508c2483fc41",
+        "U83-far.glb": "72e27ea8cd6c754ff2c185793a350b995db0e5d66b370381cd9704c8ff9e7b72",
+        "U83-hull.glb": "ddd7149080a8139b53766fc851e00003930669d69c9f6c8ea14c9f53816eb0bb"
+      },
+      "sizeBytes": 70669682,
+      "archiveSHA256": "289cf3755b1d2159f13287db49ebd5cc0d7521e6e668a4ec2a58686ca696654a",
+      "previews": [
+        "previews/U83/U83-1.jpg",
+        "previews/U83/U83-2.jpg",
+        "previews/U83/U83-3.jpg"
+      ],
+      "category": "salt"
+    },
+    {
+      "id": "U84",
+      "zh": "燕尾石膏晶簇",
+      "en": "Swallowtail Crystals",
+      "revision": "U84-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U84-Swallowtail-Crystals.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 1205,
+      "triangles": {
+        "near": 441576,
+        "mid": 79576,
+        "far": 6336,
+        "hull": 6336
+      },
+      "blenderBounds": [
+        [
+          -4871.1279296875,
+          -4102.310546875,
+          -97.9373779296875
+        ],
+        [
+          -25.072948455810547,
+          -1421.682861328125,
+          1962.414794921875
+        ]
+      ],
+      "blenderCentre": [
+        -2448.1,
+        -2761.997,
+        932.239
+      ],
+      "gltfCentre": [
+        -2448.1,
+        932.239,
+        2761.997
+      ],
+      "sha256": {
+        "U84.blend": "860c18ac58579eb10867e13ec21a659c2e061250a956346eb6f06588c0f42224",
+        "U84-near.glb": "b66494abb181060d2994d6df0d43811ef2614fbea0595cde086c9cd519a0e539",
+        "U84-mid.glb": "d33b94e4f7a109fbe99947216290895761509517943fcf909f686bc3fc419758",
+        "U84-far.glb": "a74ad72465468b95a31a937f9f22d4b81ced8733ba7d405e532be9bb983a44ab",
+        "U84-hull.glb": "dd0dc39160feba74029eb42dc0d1165b32f76fb51fec2155852919c80389b944"
+      },
+      "sizeBytes": 31733225,
+      "archiveSHA256": "a24ef03d14f6ad25169e87c087bb6dd93f73446d9d189e85cd4a55a2080d891b",
+      "previews": [
+        "previews/U84/U84-3.jpg",
+        "previews/U84/U84-1.jpg",
+        "previews/U84/U84-2.jpg"
+      ],
+      "category": "salt"
+    },
+    {
+      "id": "U85",
+      "zh": "漏斗盐晶",
+      "en": "Hopper Crystals",
+      "revision": "U85-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U85-Hopper-Crystals.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 830,
+      "triangles": {
+        "near": 642216,
+        "mid": 127872,
+        "far": 10200,
+        "hull": 10200
+      },
+      "blenderBounds": [
+        [
+          202.56837463378906,
+          -1916.8214111328125,
+          -210.4992218017578
+        ],
+        [
+          4676.18701171875,
+          2586.03515625,
+          1865.9532470703125
+        ]
+      ],
+      "blenderCentre": [
+        2439.378,
+        334.607,
+        827.727
+      ],
+      "gltfCentre": [
+        2439.378,
+        827.727,
+        -334.607
+      ],
+      "sha256": {
+        "U85.blend": "9437328d057359d0921616a5f824d1b95e45ab35f6b0b5292f64ab702e8f7404",
+        "U85-near.glb": "5d042af4cccb75322ae280077c871568bb7e43467d6c2ae066b856d7ffd04420",
+        "U85-mid.glb": "50c687fef5dc9259b727ca47ca2e1ede7307559b61e29d09f119e10b1300b516",
+        "U85-far.glb": "42491a4385195b80655d68a88b6f8af6e34582293ed59e5260cca0b8f893e75f",
+        "U85-hull.glb": "aa608b9a0442f9c0ee756938717d716fbaa7eaeb19f54b650f6a654163808085"
+      },
+      "sizeBytes": 45013806,
+      "archiveSHA256": "93cdb3645823bd65b41e09db79da28d231b833401b40d2d318cd5ddfa4383049",
+      "previews": [
+        "previews/U85/U85-1.jpg",
+        "previews/U85/U85-2.jpg",
+        "previews/U85/U85-3.jpg"
+      ],
+      "category": "salt"
+    },
+    {
+      "id": "U86",
+      "zh": "双扇盐泉",
+      "en": "Salt Springs",
+      "revision": "U86-v04",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U86-Salt-Springs.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 88,
+      "triangles": {
+        "near": 1281348,
+        "mid": 207272,
+        "far": 42724,
+        "hull": 42724
+      },
+      "blenderBounds": [
+        [
+          -888.917236328125,
+          -5143.80126953125,
+          -57.89202880859375
+        ],
+        [
+          3705.809326171875,
+          -2239.138916015625,
+          883.4475708007812
+        ]
+      ],
+      "blenderCentre": [
+        1408.446,
+        -3691.47,
+        412.778
+      ],
+      "gltfCentre": [
+        1408.446,
+        412.778,
+        3691.47
+      ],
+      "sha256": {
+        "U86.blend": "22690f6a25856ba712aa98f5e51f576d18abb66172dd5a1ac02a7fd27a994909",
+        "U86-near.glb": "b3c78f5bd6d1515698b543431b494f472894dc1793e2e23ef8c4937a4e2dcd2a",
+        "U86-mid.glb": "e102a970200d93885fffd05a19844c2bc934e54a25df149060d271f008b36694",
+        "U86-far.glb": "2c07b4fb860c4d56a3715d79b86bb91731ce094ec21419b986811c32a357bc6d",
+        "U86-hull.glb": "5a425274c3e6f3dde32606bad811165ec144c86ff8449e32f462624501350a90"
+      },
+      "sizeBytes": 94234168,
+      "archiveSHA256": "e9697f198d30c1682d71a2539e523dc4fdf25cbd28dee6738983a94eb52d0c79",
+      "previews": [
+        "previews/U86/U86-1.jpg",
+        "previews/U86/U86-2.jpg",
+        "previews/U86/U86-3.jpg"
+      ],
+      "category": "salt"
+    },
+    {
+      "id": "U87",
+      "zh": "巨兽遗骸",
+      "en": "Leviathan Skeleton",
+      "revision": "U87-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U87-Leviathan-Skeleton.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 347,
+      "triangles": {
+        "near": 1087300,
+        "mid": 208602,
+        "far": 35240,
+        "hull": 35240
+      },
+      "blenderBounds": [
+        [
+          -2077.421630859375,
+          -14542.3232421875,
+          -170.2029266357422
+        ],
+        [
+          1887.672119140625,
+          -8376.15234375,
+          1898.7340087890625
+        ]
+      ],
+      "blenderCentre": [
+        -94.875,
+        -11459.238,
+        864.266
+      ],
+      "gltfCentre": [
+        -94.875,
+        864.266,
+        11459.238
+      ],
+      "sha256": {
+        "U87.blend": "e69525e0e2d130e6971b790d303297a40bc7103552d8e79deaf2b54d1d479a09",
+        "U87-near.glb": "d3e299c6f23872bdcdb2238152cd11e8ec7b9d72aa3694ee6daa5f70fa7a3f9a",
+        "U87-mid.glb": "85caaddd49292c7a5a93a72d66bba3eb29279426467ca7fb376b4b3bdaaabca2",
+        "U87-far.glb": "4f581c163b819c71ff11564701d88383471022f84f82d469277e63075a999ecc",
+        "U87-hull.glb": "3de0e1402ffccffc28d743f3463ddace8dae44d6d2e07f1e48314d08f8e710f1"
+      },
+      "sizeBytes": 93520638,
+      "archiveSHA256": "5cc9a86ee67515d442628eb7a4d24044a62c2ea0cdae85a6baf6701d0bb35d9f",
+      "previews": [
+        "previews/U87/U87-1.jpg",
+        "previews/U87/U87-2.jpg",
+        "previews/U87/U87-3.jpg"
+      ],
+      "category": "life"
+    },
+    {
+      "id": "U88",
+      "zh": "山前冲积扇",
+      "en": "Alluvial Fans",
+      "revision": "U88-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U88-Alluvial-Fans.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 71,
+      "triangles": {
+        "near": 1647002,
+        "mid": 415994,
+        "far": 100906,
+        "hull": 100906
+      },
+      "blenderBounds": [
+        [
+          -10576.310546875,
+          -16564.626953125,
+          -528.7692260742188
+        ],
+        [
+          12573.0322265625,
+          16716.251953125,
+          2211.346923828125
+        ]
+      ],
+      "blenderCentre": [
+        998.361,
+        75.812,
+        841.289
+      ],
+      "gltfCentre": [
+        998.361,
+        841.289,
+        -75.812
+      ],
+      "sha256": {
+        "U88.blend": "d34cb18f9b557828ea0e402c668198055c0f79d1fb8f3c02dabbec9fc112311b",
+        "U88-near.glb": "7f197e6970433d1c4fea0a03096f66b35b0660e1a8c6b20f3886bd732e6ba467",
+        "U88-mid.glb": "1e2d9096bde5800103a6fe5f8cfa06d1d973f09cd0cf7061f1a34007dcfdb5eb",
+        "U88-far.glb": "fd9e6d60b5a737e48d9869936bff7bf3b49d4707b1bf8d741bff2c3bc70fe206",
+        "U88-hull.glb": "3c08008402b988aaa7207d1e2111244b91aac6509b31638f4ec908908d68bff1"
+      },
+      "sizeBytes": 131638652,
+      "archiveSHA256": "b1bc4d5e2e0b7b40ab5478065c4381c422ee4714d3452f496d241804433eb98c",
+      "previews": [
+        "previews/U88/U88-3.jpg",
+        "previews/U88/U88-1.jpg",
+        "previews/U88/U88-2.jpg"
+      ],
+      "category": "salt"
+    },
+    {
+      "id": "U89",
+      "zh": "盐运天渠",
+      "en": "Salt Aqueduct",
+      "revision": "U89-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U89-Salt-Aqueduct.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 103,
+      "triangles": {
+        "near": 278104,
+        "mid": 148732,
+        "far": 29204,
+        "hull": 29204
+      },
+      "blenderBounds": [
+        [
+          -4582.5,
+          3656.5,
+          -138.0
+        ],
+        [
+          1508.4208984375,
+          4243.5,
+          1973.394775390625
+        ]
+      ],
+      "blenderCentre": [
+        -1537.04,
+        3950.0,
+        917.697
+      ],
+      "gltfCentre": [
+        -1537.04,
+        917.697,
+        -3950.0
+      ],
+      "sha256": {
+        "U89.blend": "6ea88ac5ef0143a22a196705e811848aad4f0bc7055c3e6f883edacb1f821e4c",
+        "U89-near.glb": "96c6d4fe1f7f3a68dc51ad8b8f097606244d67193c1f2b12503462f413bfc9f0",
+        "U89-mid.glb": "3593764d8f41fc86167a593fe4214d57ad7338e68c356238017739d7603746c9",
+        "U89-far.glb": "943da7a6a52d934aec02dca883837c366810936cb166f4cc1720a9531ca55b45",
+        "U89-hull.glb": "577a33167fcdfdb7f5f2d74ebd2f559f767a140ce1a2cb8d3e18b1266c9076f3"
+      },
+      "sizeBytes": 19519535,
+      "archiveSHA256": "2f640f166e863e62cd94df3c0d0f050883c6c541e6a7b02957fccc72c1b2740e",
+      "previews": [
+        "previews/U89/U89-1.jpg",
+        "previews/U89/U89-2.jpg",
+        "previews/U89/U89-3.jpg"
+      ],
+      "category": "canal"
+    },
+    {
+      "id": "U90",
+      "zh": "西岸盐城",
+      "en": "Salt City",
+      "revision": "U90-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U90-Salt-City.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 412,
+      "triangles": {
+        "near": 448974,
+        "mid": 182044,
+        "far": 63646,
+        "hull": 63646
+      },
+      "blenderBounds": [
+        [
+          -4571.00244140625,
+          2068.859375,
+          -51.75743865966797
+        ],
+        [
+          -950.895751953125,
+          5043.935546875,
+          2153.284912109375
+        ]
+      ],
+      "blenderCentre": [
+        -2760.949,
+        3556.397,
+        1050.764
+      ],
+      "gltfCentre": [
+        -2760.949,
+        1050.764,
+        -3556.397
+      ],
+      "sha256": {
+        "U90.blend": "7db253a1d698279cb8b7425494a65b204b36af725b91a02de694a09c35238543",
+        "U90-near.glb": "d2538239302cc582f8e14c23c781bb62e53d3f6b0dd04c77a6a018e7cab8e1cb",
+        "U90-mid.glb": "10e3082732fe5ee2ab519e9275e76ce7cffcabd5c0a17311dc43e2bf98cc5b30",
+        "U90-far.glb": "a24c29d45dbfcc7771fc440395f4ea49dcd3035e73cbe697c938479fcddd21ab",
+        "U90-hull.glb": "ba48bfd1fc6830587699238fb5b4d8ac9a1c5a03edba253000a26f43eaf5995c"
+      },
+      "sizeBytes": 31878369,
+      "archiveSHA256": "3601e6655ae5223f3c9f7027ee98461a81eb422d16c13b944ceb88beed9a8bae",
+      "previews": [
+        "previews/U90/U90-2.jpg",
+        "previews/U90/U90-1.jpg",
+        "previews/U90/U90-3.jpg"
+      ],
+      "category": "canal"
+    },
+    {
+      "id": "U91",
+      "zh": "东岸精炼厂",
+      "en": "Salt Refinery",
+      "revision": "U91-v03",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U91-Salt-Refinery.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 172,
+      "triangles": {
+        "near": 191486,
+        "mid": 115134,
+        "far": 33202,
+        "hull": 33202
+      },
+      "blenderBounds": [
+        [
+          -687.0,
+          2409.5,
+          -138.0
+        ],
+        [
+          1307.0,
+          6324.0,
+          1406.0
+        ]
+      ],
+      "blenderCentre": [
+        310.0,
+        4366.75,
+        634.0
+      ],
+      "gltfCentre": [
+        310.0,
+        634.0,
+        -4366.75
+      ],
+      "sha256": {
+        "U91.blend": "fa8dd9531c193793ba1502119a58bd34ee414a492a295bfecf75260cf142b330",
+        "U91-near.glb": "bd8badaa1a7f190d2585f2ff930bafa75c9001b34068f3167134060d47e8d622",
+        "U91-mid.glb": "fe59947d44fab98d2581eff8bfde42bca433ec9e074ebaae6c4d590cc513df1e",
+        "U91-far.glb": "e55c0008f328f3b3c0fb91806c541cdd7e6a201fc7b1eeaa91b484c4e95c4dd9",
+        "U91-hull.glb": "c008702e971ce7c38f023f5c012401fdf9c1e45c9e811687560fe03b86586df2"
+      },
+      "sizeBytes": 14889945,
+      "archiveSHA256": "3cfdc9172e5d95c1d2d21eeb74f24cbd7d8b96c127a15b19d75c3c2de4409b24",
+      "previews": [
+        "previews/U91/U91-1.jpg",
+        "previews/U91/U91-2.jpg",
+        "previews/U91/U91-3.jpg"
+      ],
+      "category": "canal"
+    },
+    {
+      "id": "U92",
+      "zh": "盐运机械",
+      "en": "Salt Machinery",
+      "revision": "U92-v02",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U92-Salt-Machinery.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 64,
+      "triangles": {
+        "near": 99500,
+        "mid": 49456,
+        "far": 22852,
+        "hull": 22852
+      },
+      "blenderBounds": [
+        [
+          -1407.5,
+          2494.0126953125,
+          126.19999694824219
+        ],
+        [
+          177.0,
+          4917.7998046875,
+          1517.9873046875
+        ]
+      ],
+      "blenderCentre": [
+        -615.25,
+        3705.906,
+        822.094
+      ],
+      "gltfCentre": [
+        -615.25,
+        822.094,
+        -3705.906
+      ],
+      "sha256": {
+        "U92.blend": "3830daa2bc8a1a99198be11a33eb409e92ed5fa75251572f261c833f1da566c7",
+        "U92-near.glb": "2736cf17fc5ed6575dd103bb71d9213d14c9bd3d872b5ad1d700d3e999f72745",
+        "U92-mid.glb": "9985e8ef62599a7adcabbae294c56ff1fed7681645027494308a627275592b2a",
+        "U92-far.glb": "6bd3d363fca0134b832cf1f78dc9d7c02a5c0cf6fbc3082eef37b91fae967ea7",
+        "U92-hull.glb": "07e5dd2bee218b4d518a6adb3b1799b6079f4daa108666a32ee96fbdbdda4a88"
+      },
+      "sizeBytes": 5662872,
+      "archiveSHA256": "8d6b8dca20bd94943abf150741dc4b64ba45ff434b45bf4cfd254c7c9e163bd2",
+      "previews": [
+        "previews/U92/U92-3.jpg",
+        "previews/U92/U92-1.jpg",
+        "previews/U92/U92-2.jpg"
+      ],
+      "category": "canal"
+    },
+    {
+      "id": "U93",
+      "zh": "北隘晶窗",
+      "en": "Crystal Windows",
+      "revision": "U93-v01",
+      "author": "MID（CZJ-HEART）",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/CZJ-HEART/MID-3D",
+      "download": "https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U93-Crystal-Windows.zip",
+      "blender": "5.2.6 LTS",
+      "units": "metres",
+      "meshObjects": 96,
+      "triangles": {
+        "near": 1158288,
+        "mid": 333336,
+        "far": 39770,
+        "hull": 39770
+      },
+      "blenderBounds": [
+        [
+          -2181.781982421875,
+          6319.26416015625,
+          -176.9621124267578
+        ],
+        [
+          2384.7646484375,
+          10690.2880859375,
+          3734.17919921875
+        ]
+      ],
+      "blenderCentre": [
+        101.491,
+        8504.776,
+        1778.609
+      ],
+      "gltfCentre": [
+        101.491,
+        1778.609,
+        -8504.776
+      ],
+      "sha256": {
+        "U93.blend": "0b6c2650575623b705225cc133a3db8fd2ba11d932026ae32b453b32df5a76ae",
+        "U93-near.glb": "c0feb9f99fb56507b186e911385060f542b418340e63761c56ebe7be735f3774",
+        "U93-mid.glb": "796450b77bf86e579c09af7ca66900954a2ce1a11d14da137e0548598f51c812",
+        "U93-far.glb": "af4924085c89108fd96dd41b8e0990af0fc9c2379fdf7343fbef4ac9c08a1656",
+        "U93-hull.glb": "05673cab6ef2cdf554aed4501b6c3be64acedeebbdeeb7341f11bbec5f9b5418"
+      },
+      "sizeBytes": 93029710,
+      "archiveSHA256": "da82f1d8334c31b6abe6a111bfee6436810fb36b7581c12354b1fdb428ad55a7",
+      "previews": [
+        "previews/U93/U93-1.jpg",
+        "previews/U93/U93-2.jpg",
+        "previews/U93/U93-3.jpg"
+      ],
+      "category": "salt"
+    }
+  ]
+}

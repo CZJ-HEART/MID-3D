@@ -1,46 +1,55 @@
-# MID-3D · Firefly Bay Lighthouse
+# MID-3D
 
-[简体中文](README.md) · [Download ZIP](https://github.com/CZJ-HEART/MID-3D/archive/refs/heads/main.zip) · [CC BY 4.0](LICENSE)
+[简体中文](README.md) · [All downloads](https://github.com/CZJ-HEART/MID-3D/releases/tag/v1.0.0) · [Lighthouse example](models/U74/README.en.md) · [CC BY 4.0](LICENSE)
 
-**U74** is a lighthouse you can fly through in *Echoes of the Horizon · Boundless*. A pair of curved supports holds the lantern above the harbour. A maintenance pod rides the outer rail. From sea level, the open centre frames the night sky.
+**93 model sets from *Echoes of the Horizon · Boundless*** by **MID（CZJ-HEART）**. Explore the floating cities, fly through an arch in the ice, or take apart a working harbour. Each ZIP has an editable Blender scene, three visible levels of detail and a separate collision mesh.
 
-![A fighter approaching the lighthouse and bridge over Firefly Bay](previews/harbour.jpg)
+**Start with one model** — [Firefly Bay Lighthouse](https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U74-Firefly-Bay-Lighthouse.zip) · [Sky Ray](https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U47-Sky-Ray.zip) · [Cloudship](https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/U41-Cloudship.zip)
 
-*In-game view. The download contains the lighthouse. The ship, water, harbour, sky and moving light beams belong to the game scene.*
+## Browse the collection
 
-## Model previews
+Choose a category to see every model from three angles and download individual ZIP files.
 
-| Tower and foundation | Lantern and lens | Service pod and rail |
+| [![Orbital stations](previews/U06/U06-1.jpg)](catalog/orbital.md) | [![Cloud cities and craft](previews/U41/U41-1.jpg)](catalog/clouds.md) | [![Creatures and fossils](previews/U47/U47-2.jpg)](catalog/life.md) |
 |:---:|:---:|:---:|
-| ![Full tower](previews/tower.jpg) | ![Lantern detail](previews/lens.jpg) | ![Service pod detail](previews/arch.jpg) |
+| **[Orbital stations](catalog/orbital.md)** · 9 | **[Cloud cities and craft](catalog/clouds.md)** · 8 | **[Creatures and fossils](catalog/life.md)** · 7 |
 
-These three views were rendered from the included Blender file. Select an image for the full resolution.
+| [![Telescopes and ice harvesting](previews/U51/U51-2.jpg)](catalog/instruments.md) | [![Ice fields and polar research](previews/U04/U04-1.jpg)](catalog/ice.md) | [![Moons and comets](previews/U34/U34-1.jpg)](catalog/rings.md) |
+|:---:|:---:|:---:|
+| **[Telescopes and ice harvesting](catalog/instruments.md)** · 6 | **[Ice fields and polar research](catalog/ice.md)** · 11 | **[Moons and comets](catalog/rings.md)** · 7 |
 
-## Choose a file
+| [![Coasts and caves](previews/U67/U67-1.jpg)](catalog/coast.md) | [![Forests and reefs](previews/U72/U72-1.jpg)](catalog/flora.md) | [![Harbours and boats](previews/U74/U74-1.jpg)](catalog/port.md) |
+|:---:|:---:|:---:|
+| **[Coasts and caves](catalog/coast.md)** · 9 | **[Forests and reefs](catalog/flora.md)** · 7 | **[Harbours and boats](catalog/port.md)** · 3 |
 
-Open [U74.blend](models/U74/U74.blend) to edit the lighthouse. It contains 71 mesh objects, lights, a camera and reference markers. Tested in Blender 5.2.6 LTS with no external textures required.
+| [![Volcanoes and geothermal systems](previews/U62/U62-1.jpg)](catalog/lava.md) | [![Rock and crystal formations](previews/U93/U93-1.jpg)](catalog/salt.md) | [![Saltworks and aqueducts](previews/U90/U90-2.jpg)](catalog/canal.md) |
+|:---:|:---:|:---:|
+| **[Volcanoes and geothermal systems](catalog/lava.md)** · 12 | **[Rock and crystal formations](catalog/salt.md)** · 10 | **[Saltworks and aqueducts](catalog/canal.md)** · 4 |
 
-For a game engine, start with one visible level of detail. Add the collision mesh separately if needed.
+## Using the files
 
-| File | Use | Triangles |
-|---|---|---:|
-| [U74-near.glb](models/U74/U74-near.glb) | Fly-throughs and close-ups | 118,680 |
-| [U74-mid.glb](models/U74/U74-mid.glb) | Mid-range flight | 59,132 |
-| [U74-far.glb](models/U74/U74-far.glb) | Distant views | 25,286 |
-| [U74-hull.glb](models/U74/U74-hull.glb) | Collision only, no materials. Hide this mesh. | 25,286 |
+1. **Download** the ZIP for a model in the catalogue or in Releases. GitHub’s green **Code → Download ZIP** includes the catalogues, previews and U74 sample only.
+2. **Edit** the `.blend` in Blender. All 93 files were tested in Blender 5.2.6 LTS. Select a mesh and press Numpad Period to frame it. Several sets contain scattered parts or specimens. The bounds centre in `model.json` helps locate them.
+3. **Import** one of `near`, `mid` or `far` for display. Use `hull` only for collision. Visible GLBs use vertex colours (`COLOR_0`). The files retain their original scale in metres. Blender is Z-up and glTF is Y-up. Move all levels and markers together when recentering.
+4. **Recreate motion and lighting** in your engine. The downloads contain static assets. In-game shaders, water, weather and simulation are separate. For large terrain, preview the far mesh first.
 
-## Import tips
+The [lighthouse guide](models/U74/README.en.md) shows the model in Blender and in the game.
 
-- **Finding the tower** — The files retain the harbour's world coordinates. Select a mesh in Blender and press Numpad Period to frame it. The base reference point is `(1256, 2788, 0)` metres in Blender and `(1256, 0, -2788)` in glTF. Move the meshes and markers together when recentering.
-- **Colour** — The visible meshes use vertex colours. Use Material Preview in Blender or a shader that reads `COLOR_0` in your engine.
-- **Scale and axes** — Units are metres. Blender uses Z up and glTF uses Y up.
+<details>
+<summary>Download all 93 ZIPs with GitHub CLI (4.56 GB)</summary>
+
+Run this in an empty directory with [GitHub CLI](https://cli.github.com/) installed and signed in. The command also downloads the checksum list.
+
+```sh
+gh release download v1.0.0 --repo CZJ-HEART/MID-3D --pattern "U*.zip" --pattern "SHA256SUMS.txt"
+```
+
+</details>
 
 ## Licence and credit
 
-[**MID（CZJ-HEART）**](https://github.com/CZJ-HEART) licenses the lighthouse models under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use, adapt and redistribute them commercially. Credit the creator, link to the source and licence, and indicate changes. The model licence excludes other game content shown in the previews.
+**MID（CZJ-HEART）** licenses the models under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can modify, redistribute and use them commercially. Keep the creator, source and licence links in your credits and indicate any changes. The licence covers the published models. Game code, music and other scenery shown in the game screenshot are excluded.
 
-Suggested credit
+> MID-3D · MID（CZJ-HEART） · https://github.com/CZJ-HEART/MID-3D · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
-> Firefly Bay Lighthouse U74 · MID（CZJ-HEART） · https://github.com/CZJ-HEART/MID-3D · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
-
-[Full licence text](LICENSE)
+[Licence text](LICENSE) · [Release checksums](https://github.com/CZJ-HEART/MID-3D/releases/download/v1.0.0/SHA256SUMS.txt) · [Machine-readable catalogue](catalog.json)
